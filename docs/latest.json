@@ -1,176 +1,117 @@
 {
-  "session": "Pre-Market (04:00-09:30 ET)",
-  "updated_et": "2026-12-02 07:42 EST",
-  "market_mood": "Cautiously Bullish",
-  "overall_sentiment_score": 38,
-  "executive_summary": "Markets navigate a transitional pre-market session following the passing of investing legend Warren Buffett and mixed tech momentum, with AI hardware and defense plays leading active rotations. Key mega-caps like Apple and Tesla hold strong technical postures above major SMAs, though overbought conditions in select high-flyers urge tactical selectivity.",
-  "recommendations": [
-    {
-      "ticker": "TSLA",
-      "company": "Tesla, Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Accumulate",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 62.7",
-      "change_reason": "Strong momentum and favorable chart structure supported by recent cybercab developments.",
-      "sentiment_score": 65,
-      "confidence": 80,
-      "price_snapshot": "$424.46 (+36.39%)",
-      "catalyst": "Positive reception of Cybercab rides and potential Musk-SpaceX discussions.",
-      "strategy": "Scale into pullbacks near the 20D SMA with tight risk controls.",
-      "risk": "High volatility and elevated RSI approaching overbought territory."
-    },
-    {
-      "ticker": "AAPL",
-      "company": "Apple Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Watchlist / Hold",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 52.4",
-      "change_reason": "Maintains a firm technical posture above core moving averages despite Michael Burry short headlines.",
-      "sentiment_score": 45,
-      "confidence": 75,
-      "price_snapshot": "$351.19 (+13.69%)",
-      "catalyst": "Successful appeal win against $502 million patent fee in Optis dispute.",
-      "strategy": "Hold current positions; await consolidation before adding fresh capital.",
-      "risk": "Broader tech sector sentiment swings and activist short positioning."
-    },
-    {
-      "ticker": "AMZN",
-      "company": "Amazon.com, Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Accumulate",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 53.7",
-      "change_reason": "Solid uptrend regime with robust cloud and Trainium expansion prospects.",
-      "sentiment_score": 55,
-      "confidence": 75,
-      "price_snapshot": "$262.48 (-3.35%)",
-      "catalyst": "Expanding Trainium chip access to external customers.",
-      "strategy": "Accumulate on minor dips toward the 20D moving average.",
-      "risk": "Macro headwinds impacting consumer discretionary and retail margins."
-    },
-    {
-      "ticker": "AVGO",
-      "company": "Broadcom Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Strong Buy / Accumulate",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 53.7",
-      "change_reason": "Outperforming AI hardware narrative backed by custom accelerator partnerships.",
-      "sentiment_score": 75,
-      "confidence": 85,
-      "price_snapshot": "$341.86 (-12.18%)",
-      "catalyst": "Building custom AI accelerators for OpenAI with potential guide raises.",
-      "strategy": "Aggressive accumulation given strong structural demand in AI infrastructure.",
-      "risk": "Concentration risk with major hyperscaler clients."
-    },
-    {
-      "ticker": "PLTR",
-      "company": "Palantir Technologies Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Tactical Swing Buy",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D, <50D SMA | RSI 56.8",
-      "change_reason": "Rebound holding above 20D SMA supported by high-profile institutional backing.",
-      "sentiment_score": 60,
-      "confidence": 70,
-      "price_snapshot": "$180.55 (+46.72%)",
-      "catalyst": "Stanley Druckenmiller adds $15 million stake and new healthcare apprenticeship pledge.",
-      "strategy": "Swing trade momentum while respecting the 20D SMA stop-loss level.",
-      "risk": "Valuation premium leaves little room for execution missteps."
-    },
-    {
-      "ticker": "SMMT",
-      "company": "Summit Therapeutics Inc.",
-      "sector": "Broader Market",
-      "source_group": "Market Mover: Day Gainer",
-      "action": "Trim / Avoid",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 73.9",
-      "change_reason": "RSI exceeds the 72 overbought threshold following massive parabolic gains.",
-      "sentiment_score": 40,
-      "confidence": 60,
-      "price_snapshot": "$23.48 (+80.34%)",
-      "catalyst": "Massive recent momentum and clinical trial enthusiasm.",
-      "strategy": "Take profits or avoid chasing at current overbought levels.",
-      "risk": "Extreme volatility and sharp mean-reversion risk."
-    },
-    {
-      "ticker": "BE",
-      "company": "Bloom Energy Corporation",
-      "sector": "Broader Market",
-      "source_group": "Market Mover: Day Gainer",
-      "action": "Tactical Swing Buy",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 58.9",
-      "change_reason": "Clean uptrend alignment benefiting from energy infrastructure demand for data centers.",
-      "sentiment_score": 62,
-      "confidence": 70,
-      "price_snapshot": "$227.22 (+10.40%)",
-      "catalyst": "Surging power needs for AI data centers boosting alternative energy adoption.",
-      "strategy": "Enter on intraday pullbacks targeting continuation of the 5-day trajectory.",
-      "risk": "High sensitivity to broader energy sector fluctuations."
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Trim / Avoid",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "<20D & <50D SMA | RSI 41.8",
-      "change_reason": "Trading below both 20D and 50D SMAs amidst regulatory scrutiny and congressional testimony.",
-      "sentiment_score": -25,
-      "confidence": 65,
-      "price_snapshot": "$156.67 (-21.96%)",
-      "catalyst": "Lawmaker dissatisfaction following CEO testimony on chips and national security.",
-      "strategy": "Remain on sidelines until price reclaims both major moving averages.",
-      "risk": "Regulatory headwinds and near-term technical downtrend."
-    }
-  ],
+  "session": "Open Market (09:30-16:00 ET)",
+  "updated_et": "2026-12-02 11:48 EST",
+  "api_error": "gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "model_used": "Fallback",
+  "market_mood": "Feed Active",
+  "overall_sentiment_score": 0,
+  "executive_summary": "Live market data collected; see API diagnostic above.",
+  "recommendations": [],
   "top_headlines": [
     {
-      "source": "CNBC Top",
-      "ticker_tag": "MACRO",
-      "sentiment": "Bearish",
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang\u2019s evasiveness. Now they\u2019re grilling Nvidia\u2019s top lawyer.",
+      "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories"
+    },
+    {
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Why Warren Buffett thought Berkshire Hathaway\u2019s stock would rise when he died",
+      "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories"
+    },
+    {
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories"
+    },
+    {
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
+      "url": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories"
+    },
+    {
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Is it rude to ask people to give me cash \u2014 and only cash \u2014 this Christmas?",
+      "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories"
+    },
+    {
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "TD hires new chief AI officer from Google",
+      "url": "https://financialpost.com/finance/banking/td-hires-new-chief-ai-officer-from-google/?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "ARM Jumps 12.7% in 1 Week as AI Growth Meets Steep Valuation Risks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arm-jumps-12-7-1-143200134.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Arm's AWS Graviton5 Push Could Deepen Its Data Center Royalty Base",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arms-aws-graviton5-push-could-143200214.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+      "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of \u201cWillful Blindness\u201d",
+      "url": "https://www.tikr.com/blog/sandisk-sinks-8-as-nvidia-china-probe-hits-ai-stocks-lawmakers-accuse-huang-of-willful-blindness?ref=yahoofinance&tlnk=yf-261202-w7r7r7x5&.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Why Is Micron Stock Up So Much?",
+      "url": "https://www.trefis.com/stock/mu/articles/630509/why-is-micron-stock-up-so-much/2026-12-02?.tsrc=rss"
     },
     {
       "source": "Yahoo (AVGO)",
-      "ticker_tag": "AVGO",
-      "sentiment": "Bullish",
-      "title": "Broadcom Is Building OpenAI\u2019s Secret Answer to Nvidia So I Can\u2019t Stop Buying",
-      "url": "https://247wallst.com/investing/2026/12/02/broadcom-is-building-openais-secret-answer-to-nvidia-so-i-cant-stop-buying/?.tsrc=rss"
-    },
-    {
-      "source": "CNBC Top",
-      "ticker_tag": "NVDA",
-      "sentiment": "Bearish",
-      "title": "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
-      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-    },
-    {
-      "source": "Yahoo (AAPL)",
-      "ticker_tag": "AAPL",
+      "ticker_tag": "WIRE",
       "sentiment": "Neutral",
-      "title": "Michael Burry calls shorting 'a nasty habit' like gambling and cigarettes \u2014 and opens shorts on Apple and 'safe' stocks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-shorting-nasty-114500164.html?.tsrc=rss"
+      "title": "Arista Networks Just Gained 16% in a Week: Take Profits, or Buy More?",
+      "url": "https://www.tikr.com/blog/arista-networks-just-gained-16-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261202-m7g2rq49&.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (AVGO)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein\u2019s Rasgon: \u201cAt Least Broadcom Is Cheap\u201d",
+      "url": "https://www.tikr.com/blog/broadcom-soars-14-in-a-week-as-morgan-stanley-picks-it-over-nvidia-bernsteins-rasgon-at-least-broadcom-is-cheap?ref=yahoofinance&tlnk=yf-261202-475565f7&.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (AVGO)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington\u2019s Crosshairs",
+      "url": "https://finance.yahoo.com/m/acf4564d-f5b6-3eee-a810-7c87b21b0eb4/broadcom-earnings-get-a-whole.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (META)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+      "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html?.tsrc=rss"
     }
-  ],
-  "model_used": "gemini-3.5-flash-lite"
+  ]
 }
