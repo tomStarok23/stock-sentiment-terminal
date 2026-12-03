@@ -1,200 +1,117 @@
 {
   "session": "Open Market (09:30-16:00 ET)",
-  "updated_et": "2026-12-03 11:54 EST",
-  "market_mood": "Cautiously Bullish",
-  "overall_sentiment_score": 62,
-  "executive_summary": "Broader markets are showing resilience, absorbing pressures from Nvidia's senate testimony and Big Tech quantum encryption warnings that have impacted crypto and select legacy tech. Core tech names continue to exhibit robust momentum, driven by structural AI tailwinds, hardware shifts, and upcoming catalysts like Broadcom's December 9 update. Risk parameters remain focused on overbought conditions in recent market movers and technical resistances across mega-caps.",
-  "recommendations": [
-    {
-      "ticker": "TSLA",
-      "company": "Tesla, Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Strong Buy / Accumulate",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 63.8",
-      "change_reason": "Surging on reports of a potential Tesla-SpaceX merger by Christmas and solid consumer metrics.",
-      "sentiment_score": 85,
-      "confidence": 88,
-      "price_snapshot": "$428.84 (+33.15%)",
-      "catalyst": "Tesla and SpaceX aiming to announce merger by Christmas, sources report.",
-      "strategy": "Accumulate on pullbacks toward the 20D SMA ($387.20) with strict risk management.",
-      "risk": "Regulatory hurdles or volatility surrounding high-profile merger speculation."
-    },
-    {
-      "ticker": "AVGO",
-      "company": "Broadcom Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Strong Buy / Accumulate",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 54.2",
-      "change_reason": "Strong positioning ahead of December 9 AI sales update despite recent broader tech rotation.",
-      "sentiment_score": 78,
-      "confidence": 82,
-      "price_snapshot": "$343.67 (-12.38%)",
-      "catalyst": "Broadcom promised $21.7 billion in AI sales; December 9 update approaching.",
-      "strategy": "Enter on weakness keeping stops below the 50D SMA ($338.06).",
-      "risk": "Broader semiconductor sector volatility and valuation pressures."
-    },
-    {
-      "ticker": "PLTR",
-      "company": "Palantir Technologies Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Tactical Swing Buy",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 59.0",
-      "change_reason": "Continuing defense AI integration wins and strong relative performance.",
-      "sentiment_score": 74,
-      "confidence": 79,
-      "price_snapshot": "$184.41 (+46.76%)",
-      "catalyst": "Ondas deepens defense AI push with Palantir-powered Regna AI.",
-      "strategy": "Buy dips toward the 20D SMA ($165.48) for swing continuation.",
-      "risk": "Elevated valuation multiples and discrepancy between high revenue and bookings growth."
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron Technology, Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Tactical Swing Buy",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D, <50D SMA | RSI 51.6",
-      "change_reason": "Goldman Sachs upgrade providing strong fundamental backing for the ongoing memory boom.",
-      "sentiment_score": 72,
-      "confidence": 75,
-      "price_snapshot": "$770.76 (-7.08%)",
-      "catalyst": "Goldman Sachs upgraded Micron to Buy, highlighting sustained memory cycle momentum.",
-      "strategy": "Scale in gradually above the 20D SMA ($705.62).",
-      "risk": "Cyclical nature of memory chips and headwinds from below 50D SMA resistance."
-    },
-    {
-      "ticker": "META",
-      "company": "Meta Platforms, Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Watchlist / Hold",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D, <50D SMA | RSI 50.4",
-      "change_reason": "Navigating hardware strategy shifts and multibillion-dollar chip bets amid mixed technicals.",
-      "sentiment_score": 65,
-      "confidence": 70,
-      "price_snapshot": "$632.12 (+7.10%)",
-      "catalyst": "Meta considers smartphone-like device as Muse AI reshapes hardware strategy.",
-      "strategy": "Hold core positions; wait for a confirmed reclaim of the 50D SMA ($664.79) to add.",
-      "risk": "High capital expenditures on custom chips and hardware execution risks."
-    },
-    {
-      "ticker": "AMZN",
-      "company": "Amazon.com, Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Watchlist / Hold",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "<20D, >50D SMA | RSI 51.2",
-      "change_reason": "Consolidating near moving average supports while AWS and custom silicon capture investor focus.",
-      "sentiment_score": 60,
-      "confidence": 68,
-      "price_snapshot": "$259.13 (-8.76%)",
-      "catalyst": "Amazon's latest chip breakthrough and AWS growth projections for 2027.",
-      "strategy": "Monitor for a decisive move back above the 20D SMA ($259.71).",
-      "risk": "Consumer spending headwinds and intense cloud infrastructure competition."
-    },
-    {
-      "ticker": "AAPL",
-      "company": "Apple Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Trim / Avoid",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "<20D, >50D SMA | RSI 46.3",
-      "change_reason": "Under pressure due to new hardware design concerns ('Crackgate') weighing on valuation sentiment.",
-      "sentiment_score": 42,
-      "confidence": 65,
-      "price_snapshot": "$345.08 (+13.73%)",
-      "catalyst": "Apple facing fresh hardware durability scrutiny over the new iPhone Duo.",
-      "strategy": "Reduce exposure or stay sidelined until technical structure improves above the 20D SMA ($351.00).",
-      "risk": "Sustained negative product press and premium valuation contraction."
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Trim / Avoid",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "<20D & <50D SMA | RSI 39.4",
-      "change_reason": "Weighed down by CEO Senate testimony and aggressive competitive chip bets from Big Tech peers.",
-      "sentiment_score": 35,
-      "confidence": 72,
-      "price_snapshot": "$150.88 (-26.98%)",
-      "catalyst": "Nvidia CEO Jensen Huang testifies on affairs and China chip diversions amid Senate hearings.",
-      "strategy": "Avoid fresh long allocations until prices recover both major moving averages.",
-      "risk": "Regulatory headwinds, political scrutiny, and loss of momentum below both 20D and 50D SMAs."
-    },
-    {
-      "ticker": "NTSK",
-      "company": "Netskope, Inc.",
-      "sector": "EQUITY",
-      "source_group": "Market Mover: Day Gainer",
-      "action": "Trim / Avoid",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 80.2",
-      "change_reason": "Massive momentum surge following Big Tech encryption warnings, but severely overbought.",
-      "sentiment_score": 50,
-      "confidence": 60,
-      "price_snapshot": "$36.70 (+174.70%)",
-      "catalyst": "Cybersecurity stocks jump after Big Tech warns of encryption dangers and post-quantum security risks.",
-      "strategy": "Avoid entering long due to RSI (80.2) flashing extreme overbought conditions; consider profit-taking.",
-      "risk": "Sharp mean-reversion pullback given parabolic short-term price expansion."
-    }
-  ],
+  "updated_et": "2026-12-03 15:59 EST",
+  "api_error": "gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "model_used": "Fallback",
+  "market_mood": "Feed Active",
+  "overall_sentiment_score": 0,
+  "executive_summary": "Live market data collected; see API diagnostic above.",
+  "recommendations": [],
   "top_headlines": [
     {
-      "source": "CNBC Top",
-      "ticker_tag": "TSLA",
-      "sentiment": "Bullish",
-      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "How Warren Buffett\u2019s stock-selection strategy can live forever",
+      "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch",
-      "ticker_tag": "MACRO",
-      "sentiment": "Bearish",
-      "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
-      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories"
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Should you worry about AI cracking the encryption on your bank account? Here\u2019s what to know.",
+      "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories"
     },
     {
-      "source": "CNBC Top",
-      "ticker_tag": "NVDA",
-      "sentiment": "Bearish",
-      "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Big Tech\u2019s encryption warning is rattling crypto markets. Here\u2019s what needs to happen before bitcoin gets back to $60,000.",
+      "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories"
     },
     {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "MU",
-      "sentiment": "Bullish",
-      "title": "Micron Stocks Rise 3.74% After Goldman Sachs Upgrade to Buy",
-      "url": "https://finance.yahoo.com/news/micron-stocks-rise-3-74-161402743.html?.tsrc=rss"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Nvidia\u2019s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here\u2019s how exposed the S&P 500 really is.",
+      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
+    },
+    {
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. \u2018We\u2019re here to watch Jensen get raked over the coals.\u2019",
+      "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories"
+    },
+    {
+      "source": "Yahoo (NVDA)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
+      "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (NVDA)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+      "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (NVDA)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Jensen Huang Tells Senators \u201cI Don\u2019t Think I\u2019m Irreplaceable.\u201d Now They Want to Subpoena His Board",
+      "url": "https://www.tikr.com/blog/jensen-huang-tells-senators-i-dont-think-im-irreplaceable-now-they-want-to-subpoena-his-board?ref=yahoofinance&tlnk=yf-261203-g795xphv&.tsrc=rss"
     },
     {
       "source": "Yahoo (AVGO)",
-      "ticker_tag": "AVGO",
-      "sentiment": "Bullish",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+      "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (AVGO)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/03/broadcom-vs-nvidia-one-ai-giant-may-offer-investors-a-better-opportunity-heading-into-2027/?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (AVGO)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
       "title": "Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone",
       "url": "https://www.tikr.com/blog/broadcom-promised-21-7-billion-in-ai-sales-december-9-will-show-if-google-worries-were-overdone?ref=yahoofinance&tlnk=yf-261203-jxw34v8r&.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+      "url": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape",
+      "url": "https://finance.yahoo.com/technology/ai/articles/01-quantum-ahead-curve-ai-203300895.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
+      "url": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
+      "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/?.tsrc=rss"
     }
-  ],
-  "model_used": "gemini-3.5-flash-lite"
+  ]
 }
