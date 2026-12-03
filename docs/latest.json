@@ -1,117 +1,176 @@
 {
-  "session": "Open Market (09:30-16:00 ET)",
-  "updated_et": "2026-12-02 11:48 EST",
-  "api_error": "gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-  "model_used": "Fallback",
-  "market_mood": "Feed Active",
-  "overall_sentiment_score": 0,
-  "executive_summary": "Live market data collected; see API diagnostic above.",
-  "recommendations": [],
+  "session": "Pre-Market (04:00-09:30 ET)",
+  "updated_et": "2026-12-03 06:29 EST",
+  "market_mood": "Neutral / Mixed",
+  "overall_sentiment_score": 15,
+  "executive_summary": "Macro sentiment is mixed as equity futures decline following a seven-day winning streak for the Dow, weighed down by geopolitical tensions in Kyiv, bitcoin slumps, and regulatory/quantum security scrutiny facing big tech. While high-growth darlings like TSLA and PLTR maintain strong upside momentum, semiconductor names face headwinds from Nvidia's Senate scrutiny and shifting memory trends.",
+  "recommendations": [
+    {
+      "ticker": "TSLA",
+      "company": "Tesla, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 62.7",
+      "change_reason": "Strong upward momentum supported by high market activity and potential merger headlines.",
+      "sentiment_score": 65,
+      "confidence": 78,
+      "price_snapshot": "$424.59 (+36.4%)",
+      "catalyst": "CLSA reports Tesla and SpaceX are speeding towards a potential merger.",
+      "strategy": "Buy on pullbacks toward the 20D SMA support at $385.01.",
+      "risk": "Regulatory hurdles or volatility surrounding merger speculation."
+    },
+    {
+      "ticker": "PLTR",
+      "company": "Palantir Technologies Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Accumulate",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 58.7",
+      "change_reason": "Continues to hold solid uptrend positioning above key moving averages with fresh analyst backing.",
+      "sentiment_score": 58,
+      "confidence": 75,
+      "price_snapshot": "$183.84 (+49.4%)",
+      "catalyst": "Fresh analyst backing and robust institutional engagement heading into 2027.",
+      "strategy": "Scale in gradually on minor intraday dips; maintain strict risk stops.",
+      "risk": "Valuation compression if broader software multiples contract."
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 53.7",
+      "change_reason": "Healthy technical posture but consolidating near-term gains amid labor protests.",
+      "sentiment_score": 40,
+      "confidence": 65,
+      "price_snapshot": "$262.47 (-3.4%)",
+      "catalyst": "Tech giants backing post-quantum cybersecurity push and new AI packaging initiatives.",
+      "strategy": "Hold existing positions; wait for stabilization above the 20D SMA.",
+      "risk": "Labor dispute headlines and debt index representation pressures."
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 53.3",
+      "change_reason": "Maintains a clean uptrend structure despite broader sector choppiness and strong Mizuho upside targets.",
+      "sentiment_score": 60,
+      "confidence": 70,
+      "price_snapshot": "$340.36 (-12.6%)",
+      "catalyst": "Mizuho highlights significant structural upside potential for Broadcom.",
+      "strategy": "Accumulate on strength as long as price remains above the 50D SMA.",
+      "risk": "Broader semiconductor sector sell-offs driven by regulatory investigations."
+    },
+    {
+      "ticker": "INTC",
+      "company": "Intel Corporation",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "Rebound (>20D, <50D SMA) | RSI 44.3",
+      "change_reason": "Attempting a rebound above its 20D SMA aided by potential Tesla supply conversations.",
+      "sentiment_score": 25,
+      "confidence": 60,
+      "price_snapshot": "$60.50 (-32.9%)",
+      "catalyst": "Reports suggest Tesla is looking to Intel as an AI chip backup.",
+      "strategy": "Monitor closely for a successful test of the 50D SMA before committing capital.",
+      "risk": "Prolonged data center chip shortages extending into 2027."
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Trim / Avoid",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "<20D & <50D SMA | RSI 39.7",
+      "change_reason": "Trading below both major SMAs and facing severe regulatory and geopolitical headwinds.",
+      "sentiment_score": -45,
+      "confidence": 80,
+      "price_snapshot": "$151.72 (-24.4%)",
+      "catalyst": "CEO Jensen Huang facing Senate scrutiny and questions regarding China chip compliance.",
+      "strategy": "Stay on the sidelines until the stock reclaims the 20D SMA.",
+      "risk": "Intensifying regulatory probes, circular financing unwinds, and geopolitical fallout."
+    },
+    {
+      "ticker": "SMMT",
+      "company": "Summit Therapeutics Inc.",
+      "sector": "EQUITY",
+      "source_group": "Market Mover",
+      "action": "Trim / Avoid",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 78.7",
+      "change_reason": "Extreme overbought conditions with RSI above 72 make chasing risky despite explosive recent gains.",
+      "sentiment_score": 30,
+      "confidence": 70,
+      "price_snapshot": "$27.69 (+112.7%)",
+      "catalyst": "Massive momentum surge driving triple-digit weekly gains.",
+      "strategy": "Take profits on aggressive spikes; avoid opening new long positions at current extreme levels.",
+      "risk": "Sharp mean-reversion pullbacks due to overextended technicals."
+    },
+    {
+      "ticker": "RKT",
+      "company": "Rocket Companies, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Market Mover",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 66.0",
+      "change_reason": "Solid uptrend regime supported by high trading volume and positive momentum.",
+      "sentiment_score": 55,
+      "confidence": 68,
+      "price_snapshot": "$15.58 (+20.8%)",
+      "catalyst": "High market interest and robust financial sector momentum.",
+      "strategy": "Buy minor dips with tight stop losses below the 20D SMA.",
+      "risk": "Interest rate volatility impacting the broader mortgage sector."
+    }
+  ],
   "top_headlines": [
     {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang\u2019s evasiveness. Now they\u2019re grilling Nvidia\u2019s top lawyer.",
-      "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories"
+      "source": "CNBC Top",
+      "ticker_tag": "NVDA",
+      "sentiment": "Bearish",
+      "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
     },
     {
       "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Why Warren Buffett thought Berkshire Hathaway\u2019s stock would rise when he died",
-      "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories"
+      "ticker_tag": "CRWD",
+      "sentiment": "Bullish",
+      "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories"
     },
     {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories"
+      "source": "Yahoo (TSLA)",
+      "ticker_tag": "TSLA",
+      "sentiment": "Bullish",
+      "title": "Tesla Soars 12% in a Week as CLSA Says It and SpaceX Are \u201cSpeeding Towards a Merger\u201d",
+      "url": "https://www.tikr.com/blog/tesla-soars-12-in-a-week-as-clsa-says-it-and-spacex-are-speeding-towards-a-merger?ref=yahoofinance&tlnk=yf-261203-5pp4fr9f&.tsrc=rss"
     },
     {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
-      "url": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Is it rude to ask people to give me cash \u2014 and only cash \u2014 this Christmas?",
-      "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories"
-    },
-    {
-      "source": "Yahoo (GOOGL)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "TD hires new chief AI officer from Google",
-      "url": "https://financialpost.com/finance/banking/td-hires-new-chief-ai-officer-from-google/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (GOOGL)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "ARM Jumps 12.7% in 1 Week as AI Growth Meets Steep Valuation Risks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/arm-jumps-12-7-1-143200134.html?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (GOOGL)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Arm's AWS Graviton5 Push Could Deepen Its Data Center Royalty Base",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/arms-aws-graviton5-push-could-143200214.html?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-      "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of \u201cWillful Blindness\u201d",
-      "url": "https://www.tikr.com/blog/sandisk-sinks-8-as-nvidia-china-probe-hits-ai-stocks-lawmakers-accuse-huang-of-willful-blindness?ref=yahoofinance&tlnk=yf-261202-w7r7r7x5&.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Why Is Micron Stock Up So Much?",
-      "url": "https://www.trefis.com/stock/mu/articles/630509/why-is-micron-stock-up-so-much/2026-12-02?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Arista Networks Just Gained 16% in a Week: Take Profits, or Buy More?",
-      "url": "https://www.tikr.com/blog/arista-networks-just-gained-16-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261202-m7g2rq49&.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein\u2019s Rasgon: \u201cAt Least Broadcom Is Cheap\u201d",
-      "url": "https://www.tikr.com/blog/broadcom-soars-14-in-a-week-as-morgan-stanley-picks-it-over-nvidia-bernsteins-rasgon-at-least-broadcom-is-cheap?ref=yahoofinance&tlnk=yf-261202-475565f7&.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington\u2019s Crosshairs",
-      "url": "https://finance.yahoo.com/m/acf4564d-f5b6-3eee-a810-7c87b21b0eb4/broadcom-earnings-get-a-whole.html?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (META)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-      "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html?.tsrc=rss"
+      "source": "CNBC Top",
+      "ticker_tag": "MACRO",
+      "sentiment": "Bearish",
+      "title": "Stock futures decline after Dow extends gains for a seventh day: Live updates",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
     }
-  ]
+  ],
+  "model_used": "gemini-3.5-flash-lite"
 }
