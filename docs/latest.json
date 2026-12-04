@@ -1,117 +1,176 @@
 {
-  "session": "Open Market (09:30-16:00 ET)",
-  "updated_et": "2026-12-04 12:55 EST",
-  "api_error": "gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: ",
-  "model_used": "Fallback",
-  "market_mood": "Feed Active",
-  "overall_sentiment_score": 0,
-  "executive_summary": "Live market data collected; see API diagnostic above.",
-  "recommendations": [],
+  "session": "Post-Market (16:00-20:00 ET)",
+  "updated_et": "2026-12-04 17:11 EST",
+  "market_mood": "Neutral / Mixed",
+  "overall_sentiment_score": 12,
+  "executive_summary": "US equity markets exhibit a mixed post-market posture following a choppy session marked by Nvidia's delayed 10-Q filing, lingering questions over OpenAI's finances, and an unexpected dip in November employment figures. While macroeconomic pressures and chip rout headwinds cap broader upside, select tech leaders and cybersecurity names show resilient momentum. Investors remain cautious, balancing defensive allocations against opportunistic tech swing plays.",
+  "recommendations": [
+    {
+      "ticker": "TSLA",
+      "company": "Tesla, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 56.7",
+      "change_reason": "Maintains a strong technical uptrend above both moving averages despite broader market friction.",
+      "sentiment_score": 65,
+      "confidence": 75,
+      "price_snapshot": "$410.65 (+25.45%)",
+      "catalyst": "Robust momentum despite robotaxi debate and valuation scrutiny.",
+      "strategy": "Accumulate on pullbacks toward the 20D SMA with tight risk management.",
+      "risk": "Vulnerability to broader tech sector sentiment and high valuation multiples."
+    },
+    {
+      "ticker": "PLTR",
+      "company": "Palantir Technologies Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D, <50D SMA | RSI 53.8",
+      "change_reason": "Rebound posture remains intact, though insider selling tempers immediate aggression.",
+      "sentiment_score": 50,
+      "confidence": 60,
+      "price_snapshot": "$177.92 (+9.38%)",
+      "catalyst": "Strong institutional interest and software demand offset by insider distribution.",
+      "strategy": "Hold existing positions and monitor support near the 20D SMA.",
+      "risk": "Heavy insider dumping ($20M CTO sale) creating near-term overhead resistance."
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D, <50D SMA | RSI 48.8",
+      "change_reason": "Solid rebound off recent lows with aggressive product positioning challenging competitors.",
+      "sentiment_score": 58,
+      "confidence": 70,
+      "price_snapshot": "$625.70 (+6.42%)",
+      "catalyst": "Exploration of phone-like hardware devices threatening traditional ecosystems.",
+      "strategy": "Enter on weakness while trading above the 20D SMA.",
+      "risk": "Failing to clear the 50D SMA could trigger a retest of lower bounds."
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D, <50D SMA | RSI 47.9",
+      "change_reason": "Outperforming semiconductor peers amid positive analyst coverage and relative strength.",
+      "sentiment_score": 62,
+      "confidence": 70,
+      "price_snapshot": "$727.08 (-18.55%)",
+      "catalyst": "Goldman Sachs buy rating and perceived outperformance vs. lagging chip peers.",
+      "strategy": "Scale into long positions while 20D SMA support holds.",
+      "risk": "Broader semiconductor sector sell-off tied to NVDA regulatory/filing concerns."
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Trim / Avoid",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "<20D & <50D SMA | RSI 34.6",
+      "change_reason": "Material negative catalyst regarding delayed 10-Q filing and governance scrutiny breaks technical support.",
+      "sentiment_score": -35,
+      "confidence": 85,
+      "price_snapshot": "$138.81 (-34.51%)",
+      "catalyst": "Company reports delay in quarterly earnings filing and questions over executive stability.",
+      "strategy": "Stay sidelined until filing issues resolve and moving averages reclaim.",
+      "risk": "Regulatory overhang, potential compliance penalties, and severe downside momentum."
+    },
+    {
+      "ticker": "FTNT",
+      "company": "Fortinet, Inc.",
+      "sector": "Broader Market",
+      "source_group": "Market Mover: Day Gainer",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 73.1",
+      "change_reason": "Strong upside momentum, though RSI approaching overbought levels suggests patience.",
+      "sentiment_score": 70,
+      "confidence": 65,
+      "price_snapshot": "$178.25 (+5.92%)",
+      "catalyst": "Cybersecurity sector inflows as options bulls rotate out of tanking legacy tech.",
+      "strategy": "Wait for a minor pullback to digest overbought RSI before entering.",
+      "risk": "RSI at 73.1 leaves the stock vulnerable to short-term profit-taking."
+    },
+    {
+      "ticker": "S",
+      "company": "SentinelOne, Inc.",
+      "sector": "Broader Market",
+      "source_group": "Market Mover: Day Gainer",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 75.9",
+      "change_reason": "Massive daily gain drives RSI into overbought territory, ruling out immediate new buys.",
+      "sentiment_score": 72,
+      "confidence": 60,
+      "price_snapshot": "$31.89 (+52.00%)",
+      "catalyst": "Strong cybersecurity momentum and heavy day-gainer buying pressure.",
+      "strategy": "Hold current shares; avoid new capital deployment until RSI cools below 70.",
+      "risk": "Extreme overbought conditions (RSI 75.9) increase reversion risk."
+    },
+    {
+      "ticker": "DOCU",
+      "company": "DocuSign, Inc.",
+      "sector": "Broader Market",
+      "source_group": "Market Mover: Day Gainer",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 64.9",
+      "change_reason": "Solid breakout rally with healthy RSI headroom below overbought thresholds.",
+      "sentiment_score": 68,
+      "confidence": 72,
+      "price_snapshot": "$88.28 (+53.42%)",
+      "catalyst": "Strong momentum buying and cloud software sector rotation.",
+      "strategy": "Buy initial tranches on minor intraday consolidations.",
+      "risk": "High volatility associated with aggressive post-earnings or momentum spikes."
+    }
+  ],
   "top_headlines": [
     {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "This hedge-fund manager says these two stocks could be the real AI play",
-      "url": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories"
+      "source": "CNBC Top",
+      "ticker_tag": "NVDA",
+      "sentiment": "Bearish",
+      "title": "Nvidia says quarterly earnings filing will be delayed",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    },
+    {
+      "source": "CNBC Top",
+      "ticker_tag": "MACRO",
+      "sentiment": "Bullish",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
     },
     {
       "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
-      "url": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories"
+      "ticker_tag": "NVDA",
+      "sentiment": "Bearish",
+      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI\u2019s finances",
+      "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories"
     },
     {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
-      "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories"
-    },
-    {
-      "source": "Yahoo (NVDA)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (NVDA)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Why Nvidia Stock Just Dropped Again",
-      "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (NVDA)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Why Did Micron Stock Drop on Friday?",
-      "url": "https://www.fool.com/investing/2026/12/04/why-did-micron-stock-drop-on-friday/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027",
-      "url": "https://www.fool.com/investing/2026/12/04/2-artificial-intelligence-ai-chip-stocks-to-buy-hand-over-fist-before-2027/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (INTC)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Elon Musk\u2019s Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI\u2019s Revenue Report Hits Chip Stocks",
-      "url": "https://247wallst.com/investing/2026/12/04/elon-musks-terafab-talked-to-intel-about-making-tesla-ai-chips-this-week-today-intel-is-falling-7-as-openais-revenue-report-hits-chip-stocks/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (INTC)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Musk Calls Terafab \u201cOne of the Most Important Things for US National Security.\u201d Intel Has Made the Same Pitch",
-      "url": "https://www.tikr.com/blog/musk-calls-terafab-one-of-the-most-important-things-for-us-national-security-intel-has-made-the-same-pitch?ref=yahoofinance&tlnk=yf-261204-rgvcgwmx&.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (INTC)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Intel shares fall as OpenAI revenue concerns trigger semiconductor sell-off",
-      "url": "https://www.proactiveinvestors.com/companies/news/1103005/intel-shares-fall-as-openai-revenue-concerns-trigger-semiconductor-sell-off-1103005.html?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (GOOGL)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-      "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html?.tsrc=rss"
+      "source": "CNBC Invest",
+      "ticker_tag": "MACRO",
+      "sentiment": "Bullish",
+      "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
+      "url": "https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html"
     }
-  ]
+  ],
+  "model_used": "gemini-3.5-flash-lite"
 }
