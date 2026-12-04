@@ -1,7 +1,7 @@
 {
   "session": "Open Market (09:30-16:00 ET)",
-  "updated_et": "2026-12-03 15:59 EST",
-  "api_error": "gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "updated_et": "2026-12-04 12:55 EST",
+  "api_error": "gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: ",
   "model_used": "Fallback",
   "market_mood": "Feed Active",
   "overall_sentiment_score": 0,
@@ -12,106 +12,106 @@
       "source": "MarketWatch",
       "ticker_tag": "WIRE",
       "sentiment": "Neutral",
-      "title": "How Warren Buffett\u2019s stock-selection strategy can live forever",
-      "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories"
+      "title": "This hedge-fund manager says these two stocks could be the real AI play",
+      "url": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch",
       "ticker_tag": "WIRE",
       "sentiment": "Neutral",
-      "title": "Should you worry about AI cracking the encryption on your bank account? Here\u2019s what to know.",
-      "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories"
+      "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
+      "url": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch",
       "ticker_tag": "WIRE",
       "sentiment": "Neutral",
-      "title": "Big Tech\u2019s encryption warning is rattling crypto markets. Here\u2019s what needs to happen before bitcoin gets back to $60,000.",
-      "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories"
+      "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch",
       "ticker_tag": "WIRE",
       "sentiment": "Neutral",
-      "title": "Nvidia\u2019s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here\u2019s how exposed the S&P 500 really is.",
-      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
+      "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories"
     },
     {
       "source": "MarketWatch",
       "ticker_tag": "WIRE",
       "sentiment": "Neutral",
-      "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. \u2018We\u2019re here to watch Jensen get raked over the coals.\u2019",
-      "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories"
+      "title": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
+      "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories"
     },
     {
       "source": "Yahoo (NVDA)",
       "ticker_tag": "WIRE",
       "sentiment": "Neutral",
-      "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-      "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html?.tsrc=rss"
+      "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html?.tsrc=rss"
     },
     {
       "source": "Yahoo (NVDA)",
       "ticker_tag": "WIRE",
       "sentiment": "Neutral",
-      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-      "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss"
+      "title": "Why Nvidia Stock Just Dropped Again",
+      "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/?.tsrc=rss"
     },
     {
       "source": "Yahoo (NVDA)",
       "ticker_tag": "WIRE",
       "sentiment": "Neutral",
-      "title": "Jensen Huang Tells Senators \u201cI Don\u2019t Think I\u2019m Irreplaceable.\u201d Now They Want to Subpoena His Board",
-      "url": "https://www.tikr.com/blog/jensen-huang-tells-senators-i-dont-think-im-irreplaceable-now-they-want-to-subpoena-his-board?ref=yahoofinance&tlnk=yf-261203-g795xphv&.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-      "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/03/broadcom-vs-nvidia-one-ai-giant-may-offer-investors-a-better-opportunity-heading-into-2027/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone",
-      "url": "https://www.tikr.com/blog/broadcom-promised-21-7-billion-in-ai-sales-december-9-will-show-if-google-worries-were-overdone?ref=yahoofinance&tlnk=yf-261203-jxw34v8r&.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (GOOGL)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
-      "url": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (GOOGL)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape",
-      "url": "https://finance.yahoo.com/technology/ai/articles/01-quantum-ahead-curve-ai-203300895.html?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (GOOGL)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
-      "url": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html?.tsrc=rss"
+      "title": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/?.tsrc=rss"
     },
     {
       "source": "Yahoo (MU)",
       "ticker_tag": "WIRE",
       "sentiment": "Neutral",
-      "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-      "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/?.tsrc=rss"
+      "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Why Did Micron Stock Drop on Friday?",
+      "url": "https://www.fool.com/investing/2026/12/04/why-did-micron-stock-drop-on-friday/?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027",
+      "url": "https://www.fool.com/investing/2026/12/04/2-artificial-intelligence-ai-chip-stocks-to-buy-hand-over-fist-before-2027/?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (INTC)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Elon Musk\u2019s Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI\u2019s Revenue Report Hits Chip Stocks",
+      "url": "https://247wallst.com/investing/2026/12/04/elon-musks-terafab-talked-to-intel-about-making-tesla-ai-chips-this-week-today-intel-is-falling-7-as-openais-revenue-report-hits-chip-stocks/?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (INTC)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Musk Calls Terafab \u201cOne of the Most Important Things for US National Security.\u201d Intel Has Made the Same Pitch",
+      "url": "https://www.tikr.com/blog/musk-calls-terafab-one-of-the-most-important-things-for-us-national-security-intel-has-made-the-same-pitch?ref=yahoofinance&tlnk=yf-261204-rgvcgwmx&.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (INTC)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Intel shares fall as OpenAI revenue concerns trigger semiconductor sell-off",
+      "url": "https://www.proactiveinvestors.com/companies/news/1103005/intel-shares-fall-as-openai-revenue-concerns-trigger-semiconductor-sell-off-1103005.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+      "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html?.tsrc=rss"
     }
   ]
 }
