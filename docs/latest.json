@@ -1,176 +1,117 @@
 {
-  "session": "Post-Market (16:00-20:00 ET)",
-  "updated_et": "2026-12-07 17:49 EST",
-  "market_mood": "Neutral / Mixed",
-  "overall_sentiment_score": -15,
-  "executive_summary": "US equity markets face conflicting pressures post-session, driven by tech sector volatility, geopolitical export control chatter, and high-stakes upcoming earnings. While large-cap stalwarts like Apple and Meta show relative resilience, steep drawdowns in names like Tesla and Nvidia following structural headlines weigh on overall sentiment. Technical positioning remains fractured, requiring selective tactical execution rather than broad accumulation.",
-  "recommendations": [
-    {
-      "ticker": "META",
-      "company": "Meta Platforms, Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Tactical Swing Buy",
-      "prev_action": "Tactical Swing Buy",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "RSI 55.1",
-      "change_reason": "Maintaining rating as the stock holds above the 20D SMA with stable momentum following EU AI rollout news.",
-      "sentiment_score": 45,
-      "confidence": 72,
-      "price_snapshot": "$650.60 (+9.88%)",
-      "catalyst": "Muse AI agent lands in the EU market.",
-      "strategy": "Accumulate on pullbacks toward the 20D SMA at $622.67.",
-      "risk": "Regulatory overhang and broader tech sector rotation."
-    },
-    {
-      "ticker": "AAPL",
-      "company": "Apple Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Watchlist / Hold",
-      "prev_action": "Watchlist / Hold",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "RSI 50.8",
-      "change_reason": "Retains posture as a defensive 'super staple' hovering just below the 20D SMA but above the 50D SMA.",
-      "sentiment_score": 25,
-      "confidence": 68,
-      "price_snapshot": "$349.46 (+11.53%)",
-      "catalyst": "Evercore ISI designates the stock as a market super staple.",
-      "strategy": "Hold existing positions; wait for a confirmed break above 20D SMA ($351.52) for fresh adds.",
-      "risk": "Antitrust litigation and high relative valuation multiples."
-    },
-    {
-      "ticker": "PLTR",
-      "company": "Palantir Technologies Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Tactical Swing Buy",
-      "prev_action": "Tactical Swing Buy",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "RSI 53.5",
-      "change_reason": "Continuing bullish momentum above the 20D SMA despite institutional trimming headlines.",
-      "sentiment_score": 35,
-      "confidence": 65,
-      "price_snapshot": "$177.56 (+3.23%)",
-      "catalyst": "Strong positioning in government and commercial AI contracts.",
-      "strategy": "Buy on minor intraday dips with a strict stop below the 20D SMA ($167.36).",
-      "risk": "Elevated valuation and choppy defense/software sector performance."
-    },
-    {
-      "ticker": "TSLA",
-      "company": "Tesla, Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Trim / Avoid",
-      "prev_action": "Trim / Avoid",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "RSI 43.1",
-      "change_reason": "Severe post-market pressure following the termination of SpaceX merger talks.",
-      "sentiment_score": -60,
-      "confidence": 80,
-      "price_snapshot": "$368.12 (+12.03%)",
-      "catalyst": "SpaceX-Tesla merger talks officially collapse, erasing recent gains.",
-      "strategy": "Stay sidelined until volatility settles and technical support stabilizes.",
-      "risk": "Further unwinding of speculative merger premium and downward momentum."
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Trim / Avoid",
-      "prev_action": "Trim / Avoid",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "RSI 31.8",
-      "change_reason": "Persistent weakness under both 20D and 50D SMAs alongside conflicting Congressional testimony.",
-      "sentiment_score": -45,
-      "confidence": 75,
-      "price_snapshot": "$130.87 (-41.57%)",
-      "catalyst": "Scrutiny over export controls and contradictory executive statements.",
-      "strategy": "Avoid new long exposure while trading below key moving averages.",
-      "risk": "Broader AI build-out skepticism and tightening regulatory headwinds."
-    },
-    {
-      "ticker": "AMZN",
-      "company": "Amazon.com, Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Watchlist / Hold",
-      "prev_action": "Watchlist / Hold",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "RSI 48.5",
-      "change_reason": "Consolidating near the 50D SMA with mixed signals surrounding neocloud spending.",
-      "sentiment_score": 5,
-      "confidence": 60,
-      "price_snapshot": "$255.26 (-7.00%)",
-      "catalyst": "Anthropic partnership continues to support profit outlook despite macro headwinds.",
-      "strategy": "Monitor for a decisive reclaim of the 20D SMA ($259.21).",
-      "risk": "Cloud spending deceleration and broader market risk-off sentiment."
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron Technology, Inc.",
-      "sector": "EQUITY",
-      "source_group": "Core Watchlist",
-      "action": "Trim / Avoid",
-      "prev_action": "Trim / Avoid",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "RSI 43.9",
-      "change_reason": "Trading below major moving averages as market participants label it the 'canary in the AI coal mine' ahead of earnings.",
-      "sentiment_score": -30,
-      "confidence": 70,
-      "price_snapshot": "$678.12 (-22.73%)",
-      "catalyst": "High-stakes upcoming earnings report facing immense industry scrutiny.",
-      "strategy": "Avoid aggressive positioning ahead of fundamental catalysts.",
-      "risk": "Cyclical downturn in memory pricing or disappointing forward guidance."
-    },
-    {
-      "ticker": "MMSI",
-      "company": "Merit Medical Systems, Inc.",
-      "sector": "Broader Market",
-      "source_group": "Market Mover",
-      "action": "Tactical Swing Buy",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "RSI 61.1",
-      "change_reason": "Showing steady relative strength and holding firmly above both 20D and 50D SMAs.",
-      "sentiment_score": 40,
-      "confidence": 65,
-      "price_snapshot": "$91.09 (+2.30%)",
-      "catalyst": "Strong day-gainer momentum within the broader healthcare/medtech space.",
-      "strategy": "Initiate small swing positions on minor consolidation flags.",
-      "risk": "Broader market liquidity shifts away from mid-cap growth."
-    }
-  ],
+  "session": "Overnight / Extended Wire",
+  "updated_et": "2026-12-07 22:49 EST",
+  "api_error": "gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "model_used": "Fallback",
+  "market_mood": "Feed Active",
+  "overall_sentiment_score": 0,
+  "executive_summary": "Live market data collected; see API diagnostic above.",
+  "recommendations": [],
   "top_headlines": [
     {
-      "source": "CNBC Top",
-      "ticker_tag": "TSLA",
-      "sentiment": "Bearish",
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Micron's big run hits a surprising speed bump",
+      "url": "https://www.thestreet.com/investing/stocks/micron-big-run-hits-surprising-speed-bump?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
+      "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-korean-ai-chip-011017050.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Micron Is Up 138% in 2026 but 46% Off Its June High: Take Profits, or Buy More?",
+      "url": "https://www.tikr.com/blog/micron-is-up-138-in-2026-but-46-off-its-june-high-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261207-84hvjqp9&.tsrc=rss"
+    },
+    {
+      "source": "CNBC Invest",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "This pharmaceutical stock could be a big winner in 2027",
+      "url": "https://www.cnbc.com/2026/12/07/this-pharmaceutical-stock-could-be-a-big-winner-in-2027.html"
+    },
+    {
+      "source": "CNBC Invest",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Tuesday's big stock stories: What\u2019s likely to move the market in the next trading session",
+      "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html"
+    },
+    {
+      "source": "CNBC Invest",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
       "title": "Tesla stock sinks after SpaceX merger talks end. What investors can expect next",
       "url": "https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html"
     },
     {
+      "source": "CNBC Invest",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "This is one of the first Best Stocks ever. Josh Brown on how to trade the recent breakout",
+      "url": "https://www.cnbc.com/2026/12/07/this-is-one-of-the-first-best-stocks-ever-josh-brown-on-how-to-trade-the-recent-breakout.html"
+    },
+    {
+      "source": "CNBC Invest",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "New York City Council to consider prediction market bills at Dec. 14 hearing",
+      "url": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html"
+    },
+    {
+      "source": "Yahoo (AVGO)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
+      "url": "https://www.fool.com/investing/2026/12/07/not-nvidia-not-broadcom-this-is-the-artificial-intelligence-ai-chip-stock-wall-street-is-underestimating-for-2027/?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (AVGO)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Key earnings reports to watch this week: Broadcom, Adobe and more",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (AVGO)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Prediction: Broadcom Will Skyrocket After Dec. 9. Here's Why",
+      "url": "https://www.fool.com/investing/2026/12/07/prediction-broadcom-will-skyrocket-after-dec-9-here-s-why/?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Wall Street is sorting the AI trade by who can pay for it",
+      "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
+      "url": "https://finance.yahoo.com/technology/ai/articles/most-powerful-ai-models-now-014100527.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Amazon favored to build UK\u2019s biggest data center in Teesside- ITV",
+      "url": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html?.tsrc=rss"
+    },
+    {
       "source": "MarketWatch",
-      "ticker_tag": "MU",
-      "sentiment": "Bearish",
-      "title": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
-      "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories"
-    },
-    {
-      "source": "CNBC Top",
-      "ticker_tag": "NVDA",
-      "sentiment": "Bearish",
-      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
-    },
-    {
-      "source": "Yahoo (META)",
-      "ticker_tag": "META",
-      "sentiment": "Bullish",
-      "title": "Meta Stocks Rise 3.11% as Muse AI Agent Lands in the EU",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-rise-3-11-180503188.html?.tsrc=rss"
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
+      "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories"
     }
-  ],
-  "model_used": "gemini-3.5-flash-lite"
+  ]
 }
