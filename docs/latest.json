@@ -1,200 +1,117 @@
 {
-  "session": "Overnight / Extended Wire",
-  "updated_et": "2026-12-11 02:19 EST",
-  "market_mood": "Risk-Off Bearish",
-  "overall_sentiment_score": -42,
-  "executive_summary": "Intense selling pressure across mega-cap tech and semiconductor bellwethers has triggered widespread technical breakdowns below 20D and 50D moving averages, compounded by geopolitical tensions and government shutdown risks. While large caps face regulatory and macro headwinds, relative strength is confined to select momentum movers and resilient software platforms showing positive moving-average posture.",
-  "recommendations": [
-    {
-      "ticker": "FRHC",
-      "company": "Freedom Holding Corp.",
-      "sector": "Broader Market",
-      "source_group": "Market Mover",
-      "action": "Strong Buy / Accumulate",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 59.2",
-      "change_reason": "Clean technical breakout above both moving averages with constructive mid-range RSI and solid volume surge.",
-      "sentiment_score": 78,
-      "confidence": 84,
-      "price_snapshot": "$189.17 (+26.1%)",
-      "catalyst": "Strong momentum buying and sector outperformance driving volume-backed breakout.",
-      "strategy": "Accumulate on shallow pullbacks toward $178-$182 support; stop-loss below 50D SMA ($170.16).",
-      "risk": "High beta pullback if overall market risk-off sentiment intensifies."
-    },
-    {
-      "ticker": "VSNT",
-      "company": "Versant Media Group, Inc.",
-      "sector": "Broader Market",
-      "source_group": "Market Mover",
-      "action": "Strong Buy / Accumulate",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 64.0",
-      "change_reason": "Sustained multiday trend alignment holding above key moving averages without reaching overbought territory.",
-      "sentiment_score": 68,
-      "confidence": 79,
-      "price_snapshot": "$37.72 (+2.6%)",
-      "catalyst": "Consistent accumulation and +8.8% 5-day gain pointing to strong institutional rotation.",
-      "strategy": "Scale into positions with an initial price target of $42.00; trail stop below the 20D SMA ($35.61).",
-      "risk": "Low volume liquidity traps if market breadth deteriorates further."
-    },
-    {
-      "ticker": "VKTX",
-      "company": "Viking Therapeutics, Inc.",
-      "sector": "Broader Market",
-      "source_group": "Market Mover",
-      "action": "Tactical Swing Buy",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 72.2",
-      "change_reason": "Strong momentum above moving averages, but RSI above 72 precludes a Strong Buy rating due to overbought conditions.",
-      "sentiment_score": 62,
-      "confidence": 72,
-      "price_snapshot": "$40.39 (+17.3%)",
-      "catalyst": "Heavy buying momentum in clinical biotech pipeline despite broader tech-heavy market weakness.",
-      "strategy": "Execute tactical swing entries only on consolidation dips toward $36-$37; avoid chasing extended prices.",
-      "risk": "Overbought momentum mean-reversion toward 20D SMA ($30.72)."
-    },
-    {
-      "ticker": "META",
-      "company": "Meta Platforms, Inc.",
-      "sector": "Core Watchlist",
-      "source_group": "Core Watchlist",
-      "action": "Tactical Swing Buy",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D, <50D SMA | RSI 54.0",
-      "change_reason": "Decisive reclaim of the 20D SMA (+9.15%) indicates resilient counter-trend strength versus mega-cap peers.",
-      "sentiment_score": 45,
-      "confidence": 76,
-      "price_snapshot": "$649.34 (+9.2%)",
-      "catalyst": "Relative valuation resilience highlighted in trillion-dollar tier despite activist noise over Louisiana data center.",
-      "strategy": "Initiate tactical long positioning with a near-term target at the 50D SMA resistance ($655.27).",
-      "risk": "Overhead resistance at the 50D SMA and broader macroeconomic sector drag."
-    },
-    {
-      "ticker": "PLTR",
-      "company": "Palantir Technologies Inc.",
-      "sector": "Core Watchlist",
-      "source_group": "Core Watchlist",
-      "action": "Tactical Swing Buy",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D, <50D SMA | RSI 54.1",
-      "change_reason": "Holding above 20D SMA with stable neutral momentum and positive CEO thought-leadership headlines.",
-      "sentiment_score": 38,
-      "confidence": 70,
-      "price_snapshot": "$180.87 (+3.2%)",
-      "catalyst": "CEO commentary emphasizing multi-model enterprise architecture positioning Palantir favorably as an AI orchestrator.",
-      "strategy": "Buy tactical dips above $175; watch for confirmation break above the 50D SMA ($181.31).",
-      "risk": "Failure to clear the 50D SMA line leading to range-bound churn."
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron Technology, Inc.",
-      "sector": "Core Watchlist",
-      "source_group": "Core Watchlist",
-      "action": "Watchlist / Hold",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D, <50D SMA | RSI 47.5",
-      "change_reason": "Holding just above 20D SMA support despite session weakness, supported by long-term automotive and robotics memory catalysts.",
-      "sentiment_score": 5,
-      "confidence": 63,
-      "price_snapshot": "$709.77 (-17.6%)",
-      "catalyst": "First shipment of automotive-grade LPDDR6 memory and rising demand narrative from robotics hardware.",
-      "strategy": "Remain on the sidelines; wait for price stabilization above $720 before committing capital.",
-      "risk": "Break below the 20D SMA ($700.30) could accelerate technical liquidation."
-    },
-    {
-      "ticker": "AVGO",
-      "company": "Broadcom Inc.",
-      "sector": "Core Watchlist",
-      "source_group": "Core Watchlist",
-      "action": "Watchlist / Hold",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "<20D & <50D SMA | RSI 48.5",
-      "change_reason": "Traded down beneath both 20D and 50D SMAs despite fiscal Q4 earnings commentary, invalidating long momentum.",
-      "sentiment_score": -15,
-      "confidence": 68,
-      "price_snapshot": "$322.66 (-23.6%)",
-      "catalyst": "Fiscal Q4 earnings report and guidance meet scrutiny over neocloud exposure and custom chip demand concentration.",
-      "strategy": "Hold existing exposure; monitor for a definitive base forming above $315 before adding.",
-      "risk": "Downside continuation if semiconductor market multiples experience further compression."
-    },
-    {
-      "ticker": "TSLA",
-      "company": "Tesla, Inc.",
-      "sector": "Core Watchlist",
-      "source_group": "Core Watchlist",
-      "action": "Trim / Avoid",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "<20D & <50D SMA | RSI 38.1",
-      "change_reason": "Severe 5-day drop (-18.1%) and breakdown below both key SMAs following aborted SpaceX merger negotiations.",
-      "sentiment_score": -60,
-      "confidence": 81,
-      "price_snapshot": "$347.87 (+5.1%)",
-      "catalyst": "Fallout from terminated Tesla-SpaceX merger talks and analyst consensus highlighting lingering valuation stretch.",
-      "strategy": "Trim into technical dead-cat bounces toward the $365-$375 zone.",
-      "risk": "Potential sharp short-squeeze volatility driven by retail sentiment."
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
-      "sector": "Core Watchlist",
-      "source_group": "Core Watchlist",
-      "action": "Trim / Avoid",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "<20D & <50D SMA | RSI 31.0",
-      "change_reason": "Severe multi-week breakdown below 20D and 50D SMAs compounded by geopolitical scrutiny and steep headline risk.",
-      "sentiment_score": -78,
-      "confidence": 88,
-      "price_snapshot": "$125.57 (-42.3%)",
-      "catalyst": "Capitol Hill closed-door hearings, China export probe indictments, and mounting concerns over leadership transition.",
-      "strategy": "Avoid initiating new longs; use any counter-trend relief rallies toward $140 to reduce exposure.",
-      "risk": "Oversold RSI (31.0) could produce sharp, headline-driven intraday short squeezes."
-    }
-  ],
+  "session": "Pre-Market (04:00-09:30 ET)",
+  "updated_et": "2026-12-11 05:54 EST",
+  "api_error": "gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "model_used": "Fallback",
+  "market_mood": "Feed Active",
+  "overall_sentiment_score": 0,
+  "executive_summary": "Live market data collected; see API diagnostic above.",
+  "recommendations": [],
   "top_headlines": [
     {
-      "source": "CNBC Top",
-      "ticker_tag": "MACRO",
-      "sentiment": "Bearish",
-      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-      "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
     },
     {
-      "source": "CNBC Top",
-      "ticker_tag": "NVDA",
-      "sentiment": "Bearish",
-      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+      "url": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories"
     },
     {
-      "source": "CNBC Top",
-      "ticker_tag": "NVDA",
-      "sentiment": "Bearish",
-      "title": "Nvidia\u2019s China problem: A map through the indictments",
-      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
+    },
+    {
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
+    },
+    {
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "GameStop\u2019s stock drops 13% after the company proposes more than doubling its share count",
+      "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories"
+    },
+    {
+      "source": "Yahoo (NVDA)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
+      "url": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (NVDA)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (NVDA)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html?.tsrc=rss"
+    },
+    {
+      "source": "CNBC Invest",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Friday's big stock stories: What\u2019s likely to move the market in the next trading session",
+      "url": "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html"
+    },
+    {
+      "source": "CNBC Invest",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
+      "url": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html"
+    },
+    {
+      "source": "CNBC Invest",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
+      "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html"
+    },
+    {
+      "source": "CNBC Invest",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Anthropic gets two more Wall Street endorsements: \u2018Multi-year upside\u2019",
+      "url": "https://www.cnbc.com/2026/12/10/anthropic-gets-two-more-wall-street-endorsements-multi-year-upside.html"
+    },
+    {
+      "source": "CNBC Invest",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Market volatility is surging, and rates are rising. This stock on Josh Brown's list benefits from both",
+      "url": "https://www.cnbc.com/2026/12/10/tradeweb-stock-bond-market-volatility.html"
     },
     {
       "source": "Yahoo (AVGO)",
-      "ticker_tag": "AVGO",
-      "sentiment": "Bullish",
-      "title": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/?.tsrc=rss"
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Nvidia\u2019s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb?.tsrc=rss"
     },
     {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "MU",
-      "sentiment": "Bullish",
-      "title": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge",
-      "url": "https://finance.yahoo.com/technology/ai/articles/micron-first-ship-automotive-grade-020000100.html?.tsrc=rss"
+      "source": "Yahoo (AVGO)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "\u201cWe Prefer Broadcom,\u201d Says Gil Luria: It Doubled Revenue and Will \u201cDouble Their Revenue Again\u201d",
+      "url": "https://www.tikr.com/blog/we-prefer-broadcom-says-gil-luria-it-doubled-revenue-and-will-double-their-revenue-again?ref=yahoofinance&tlnk=yf-261211-g5v6f2qw&.tsrc=rss"
     }
-  ],
-  "model_used": "gemini-3.8-flash"
+  ]
 }
