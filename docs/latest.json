@@ -1,200 +1,117 @@
 {
-  "session": "Overnight / Extended Wire",
-  "updated_et": "2026-12-16 20:47 EST",
-  "market_mood": "Neutral / Mixed",
-  "overall_sentiment_score": 15,
-  "executive_summary": "US equity futures show selective stabilization led by mega-cap technology and semiconductor rebounds ahead of Micron earnings and macro policy readouts. While structural pressure remains on banking and heavily de-rated hardware names, strong relative strength is emerging in enterprise AI platforms and satellite communications infrastructure. Maintaining a disciplined posture favoring setups holding above both the 20-day and 50-day moving averages while avoiding deeply distributed laggards.",
-  "recommendations": [
-    {
-      "ticker": "META",
-      "company": "Meta Platforms, Inc.",
-      "sector": "Communication Services",
-      "source_group": "Core Watchlist",
-      "action": "Strong Buy / Accumulate",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 54.1",
-      "change_reason": "Decisive +14.9% thrust reclaiming both key moving averages with balanced momentum.",
-      "sentiment_score": 78,
-      "confidence": 88,
-      "price_snapshot": "$677.91 (+14.93%)",
-      "catalyst": "Compute cost efficiency initiatives and utility-backed $4B Louisiana hyperscale facility tailwinds.",
-      "strategy": "Accumulate on pullbacks toward the $650 50-day SMA breakout level.",
-      "risk": "Compute threshold limits dampening developer engagement in generative AI products."
-    },
-    {
-      "ticker": "PLTR",
-      "company": "Palantir Technologies Inc.",
-      "sector": "Information Technology",
-      "source_group": "Core Watchlist",
-      "action": "Strong Buy / Accumulate",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 51.8",
-      "change_reason": "Clean trend posture above both moving averages supported by institutional enterprise partnerships.",
-      "sentiment_score": 72,
-      "confidence": 84,
-      "price_snapshot": "$182.96 (+5.13%)",
-      "catalyst": "Expansion of enterprise data partnerships and inclusion as a primary 2027 institutional pick.",
-      "strategy": "Add on intraday dips with initial support anchored at the 50D SMA ($180.62).",
-      "risk": "Multiple compression if commercial software expansion pace slows in Q1."
-    },
-    {
-      "ticker": "AVGO",
-      "company": "Broadcom Inc.",
-      "sector": "Information Technology",
-      "source_group": "Core Watchlist",
-      "action": "Tactical Swing Buy",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 56.9",
-      "change_reason": "Maintains structural uptrend above 20D/50D SMAs despite daily drawdown, supported by high-conviction partnerships.",
-      "sentiment_score": 64,
-      "confidence": 81,
-      "price_snapshot": "$360.68 (-8.22%)",
-      "catalyst": "New multi-year satellite networking and custom silicon partnership with SpaceX.",
-      "strategy": "Enter tactical swings between $350 and $360 using the 50-day SMA ($334.21) as protective stop.",
-      "risk": "High customer concentration with top 5 customers accounting for roughly 50% of revenue."
-    },
-    {
-      "ticker": "SPCX",
-      "company": "Space Exploration Technologies Corp.",
-      "sector": "Industrials / Aerospace",
-      "source_group": "Market Mover",
-      "action": "Tactical Swing Buy",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 59.7",
-      "change_reason": "Constructive breakout above 50-day SMA with strong 5-day momentum (+10.5%).",
-      "sentiment_score": 68,
-      "confidence": 79,
-      "price_snapshot": "$147.21 (+5.15%)",
-      "catalyst": "Broadcom hardware partnership and Tier-1 Wall Street endorsement as a prime 2027 holding.",
-      "strategy": "Engage tactical long positions with tight stops beneath the $142.96 50D SMA.",
-      "risk": "Regulatory scrutiny on satellite constellation launches and spectrum allocations."
-    },
-    {
-      "ticker": "ALKS",
-      "company": "Alkermes plc",
-      "sector": "Healthcare",
-      "source_group": "Market Mover",
-      "action": "Tactical Swing Buy",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D & >50D SMA | RSI 63.4",
-      "change_reason": "Powerful +38.4% high-volume trend breakout with RSI remaining well below overbought limits.",
-      "sentiment_score": 75,
-      "confidence": 76,
-      "price_snapshot": "$67.91 (+38.42%)",
-      "catalyst": "Heavy institutional accumulation and clinical pipeline momentum driving market-wide volume leadership.",
-      "strategy": "Scale small on initial entry; add on retest of $62.00 support.",
-      "risk": "Volatility expansion and mean-reversion risk following large single-day gaps."
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron Technology, Inc.",
-      "sector": "Information Technology",
-      "source_group": "Core Watchlist",
-      "action": "Watchlist / Hold",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": ">20D, <50D SMA | RSI 50.4",
-      "change_reason": "Rebound posture remains pinned just under 50-day SMA ahead of high-volatility earnings print.",
-      "sentiment_score": 25,
-      "confidence": 70,
-      "price_snapshot": "$801.79 (-17.48%)",
-      "catalyst": "$8.5B advanced memory deal countered by imminent Thursday earnings report uncertainty.",
-      "strategy": "Hold pre-earnings; await confirmed post-earnings breakout above the 50D SMA ($805.87).",
-      "risk": "High implied volatility crush and conservative FY guidance from memory cycle transitions."
-    },
-    {
-      "ticker": "TSLA",
-      "company": "Tesla, Inc.",
-      "sector": "Consumer Discretionary",
-      "source_group": "Core Watchlist",
-      "action": "Watchlist / Hold",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "<20D & <50D SMA | RSI 45.4",
-      "change_reason": "Positive daily bounce but remains capped underneath overhead resistance at both SMAs.",
-      "sentiment_score": 18,
-      "confidence": 72,
-      "price_snapshot": "$363.56 (+6.22%)",
-      "catalyst": "Formal regulatory application filing to operate commercial robotaxi service in California.",
-      "strategy": "Do not chase; await a confirmed close above the converging 20D/50D SMAs around $382.",
-      "risk": "State regulatory hurdles and pushback regarding autonomous fleet traffic congestion."
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
-      "sector": "Information Technology",
-      "source_group": "Core Watchlist",
-      "action": "Watchlist / Hold",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "<20D & <50D SMA | RSI 29.4",
-      "change_reason": "Deeply oversold posture (RSI 29.4) but severe moving-average breakdown precludes early buy rating.",
-      "sentiment_score": -15,
-      "confidence": 65,
-      "price_snapshot": "$123.28 (-45.25%)",
-      "catalyst": "Contrarian retail value flows pointing to historical 50% recovery drawdowns.",
-      "strategy": "Monitor for bottoming base formation and RSI crossover back above 30 before initiating swing.",
-      "risk": "Prolonged institutional liquidation toward lower cycle support levels."
-    },
-    {
-      "ticker": "AMZN",
-      "company": "Amazon.com, Inc.",
-      "sector": "Consumer Discretionary",
-      "source_group": "Core Watchlist",
-      "action": "Trim / Avoid",
-      "prev_action": "New",
-      "sentiment_trail": "Initial baseline",
-      "technical_badge": "<20D & <50D SMA | RSI 45.5",
-      "change_reason": "Weak technical posture below descending SMAs exacerbated by escalating municipal labor showdowns.",
-      "sentiment_score": -42,
-      "confidence": 75,
-      "price_snapshot": "$250.29 (-4.71%)",
-      "catalyst": "New York City delivery legislation standoff and public exit threats creating regional overhang.",
-      "strategy": "Reduce tactical exposure into rallies toward the $255.59 20D SMA.",
-      "risk": "Regulatory and legal disruption to last-mile fulfillment economics."
-    }
-  ],
+  "session": "Open Market (09:30-16:00 ET)",
+  "updated_et": "2026-12-17 10:47 EST",
+  "api_error": "gemini-3.8-flash:  | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "model_used": "Fallback",
+  "market_mood": "Feed Active",
+  "overall_sentiment_score": 0,
+  "executive_summary": "Live market data collected; see API diagnostic above.",
+  "recommendations": [],
   "top_headlines": [
     {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "AVGO",
-      "sentiment": "Bullish",
-      "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
-      "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html?.tsrc=rss"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Nvidia\u2019s stock heads for its biggest gain since the day of Jensen Huang\u2019s return",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories"
     },
     {
-      "source": "Yahoo (AAPL)",
-      "ticker_tag": "MU",
-      "sentiment": "Bullish",
-      "title": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
-      "url": "https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html?.tsrc=rss"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "We planned a trip to Italy on our Social Security budget \u2014 and saved hundreds of dollars by using AI",
+      "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories"
     },
     {
-      "source": "Yahoo (TSLA)",
-      "ticker_tag": "TSLA",
-      "sentiment": "Bullish",
-      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-kicks-off-regulatory-push-223049179.html?.tsrc=rss"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
     },
     {
-      "source": "Yahoo (AMZN)",
-      "ticker_tag": "AMZN",
-      "sentiment": "Bearish",
-      "title": "Amazon showdown in NYC: online retailer sticks to exit threat",
-      "url": "https://finance.yahoo.com/economy/policy/articles/amazon-showdown-nyc-online-retailer-213218073.html?.tsrc=rss"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Are you wealthy for your age? Here\u2019s the net worth that puts you in the top 10% for your age group.",
+      "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories"
     },
     {
-      "source": "CNBC Top",
-      "ticker_tag": "MACRO",
-      "sentiment": "Bearish",
-      "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+      "source": "MarketWatch",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
+      "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories"
+    },
+    {
+      "source": "Yahoo (NVDA)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Lutnick says he expects Alice Huang and associate to be indicted soon",
+      "url": "https://finance.yahoo.com/markets/stocks/article/lutnick-says-he-expects-alice-huang-and-associate-to-be-indicted-soon-152644625.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (NVDA)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Lutnick: Entity List and no sale list have the 'same outcome'",
+      "url": "https://finance.yahoo.com/video/lutnick-entity-list-and-no-sale-list-have-the-same-outcome-152215651.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (NVDA)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Cathie Wood Hasn't Bought Nvidia Stock Since Nov. 9; When Will She Stop Selling?",
+      "url": "https://www.fool.com/investing/2026/12/17/cathie-wood-hasn-t-bought-nvidia-stock-since-nov-9-when-will-she-stop-selling/?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Micron stock gains after unveiling $25 billion investment in New York manufacturing",
+      "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-gains-after-unveiling-25-billion-investment-in-new-york-manufacturing-151919320.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Wells Fargo downgrades Micron to Equal Weight ahead of earnings report",
+      "url": "https://finance.yahoo.com/video/wells-fargo-downgrades-micron-to-equal-weight-ahead-of-earnings-report-142620738.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (MU)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Stock Market Today: Dow Up 500 Points As Lutnick Testifies; Chip Firms, Micron Surge (Live Coverage)",
+      "url": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-up.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (INTC)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
+      "url": "https://finance.yahoo.com/video/why-wall-street-cant-fund-ais-18-trillion-bill-apollos-reed-rayman-142323712.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (INTC)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman",
+      "url": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-and-the-anti-ai-trade-reed-rayman-142214512.html?.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (INTC)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Intel Is Still Up 43% in a Year. Cantor Fitzgerald Says That\u2019s Enough",
+      "url": "https://www.tikr.com/blog/intel-is-still-up-44-in-a-year-cantor-fitzgerald-says-thats-enough?ref=yahoofinance&tlnk=yf-261217-c939x94h&.tsrc=rss"
+    },
+    {
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "WIRE",
+      "sentiment": "Neutral",
+      "title": "Apple\u2019s Lead Over Alphabet Just Hit a Record $1.7 Trillion. Is It the Safest Big Tech Stock for 2027?",
+      "url": "https://247wallst.com/investing/2026/12/17/apples-lead-over-alphabet-just-hit-a-record-1-7-trillion-is-it-the-safest-big-tech-stock-for-2027/?.tsrc=rss"
     }
-  ],
-  "model_used": "gemini-3.8-flash"
+  ]
 }
