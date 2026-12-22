@@ -1,117 +1,176 @@
 {
-  "session": "Post-Market (16:00-20:00 ET)",
-  "updated_et": "2026-12-21 17:15 EST",
-  "api_error": "gemini-3.8-flash:  | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-  "model_used": "Fallback",
-  "market_mood": "Feed Active",
-  "overall_sentiment_score": 0,
-  "executive_summary": "Live market data collected; see API diagnostic above.",
-  "recommendations": [],
+  "session": "Overnight / Extended Wire",
+  "updated_et": "2026-12-21 21:40 EST",
+  "market_mood": "Cautiously Bullish",
+  "overall_sentiment_score": 62,
+  "executive_summary": "US equity index futures tick higher heading into the final holiday stretch, underpinned by a broad resurgence in the mega-cap AI trade despite regulatory overhangs like House AI export control bills. Technical postures remain resilient with key leaders holding above their 20D and 50D SMAs, though overbought conditions in select high-momentum movers warrant disciplined risk management.",
+  "recommendations": [
+    {
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Strong Buy / Accumulate",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 60.7",
+      "change_reason": "Steady momentum supported by cloud and AI infrastructure expansion.",
+      "sentiment_score": 75,
+      "confidence": 85,
+      "price_snapshot": "$269.62 (+4.25%)",
+      "catalyst": "Amazon opens up to outside AI shopping agents and nuclear infrastructure deals.",
+      "strategy": "Accumulate on pullbacks toward the 20D SMA ($256.28).",
+      "risk": "Macro consumer spending slowdown and data center capex scrutiny."
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 66.6",
+      "change_reason": "Strong technical breakout well above moving averages.",
+      "sentiment_score": 70,
+      "confidence": 80,
+      "price_snapshot": "$722.49 (+31.39%)",
+      "catalyst": "Data center security position favored amid regulatory crackdowns.",
+      "strategy": "Buy breakout momentum with strict trailing stops below the 20D SMA ($651.99).",
+      "risk": "Approaching overbought RSI levels near 70."
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 69.4",
+      "change_reason": "Approaching overbought RSI threshold, favoring consolidation before fresh exposure.",
+      "sentiment_score": 68,
+      "confidence": 75,
+      "price_snapshot": "$399.79 (+8.51%)",
+      "catalyst": "Morningstar picks Broadcom to lead the next big wave of AI chips.",
+      "strategy": "Hold existing longs; wait for RSI to cool below 60 for new entries.",
+      "risk": "RSI at 69.4 signals near-term exhaustion risk."
+    },
+    {
+      "ticker": "PLTR",
+      "company": "Palantir Technologies Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 68.8",
+      "change_reason": "Strong upward trend, but high valuation multiples suggest caution.",
+      "sentiment_score": 65,
+      "confidence": 70,
+      "price_snapshot": "$207.04 (+15.06%)",
+      "catalyst": "Persistent institutional interest despite selective insider profit-taking.",
+      "strategy": "Hold core positions; avoid chasing without a retest of the $180 support region.",
+      "risk": "Lofty valuation multiples and elevated RSI."
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D, <50D SMA | RSI 54.2",
+      "change_reason": "Rebound holding cleanly above the 20D SMA with supportive AI model metrics.",
+      "sentiment_score": 62,
+      "confidence": 78,
+      "price_snapshot": "$290.16 (-15.85%)",
+      "catalyst": "Praise for Gemini Helium AI model efficiency at lower operating costs.",
+      "strategy": "Enter swing positions targeting a move back toward the 50D SMA ($296.26).",
+      "risk": "Failing to reclaim the 50D SMA resistance."
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 54.6",
+      "change_reason": "Consolidating near 20D/50D SMAs following recent announcements.",
+      "sentiment_score": 58,
+      "confidence": 72,
+      "price_snapshot": "$391.54 (+7.90%)",
+      "catalyst": "Cooling speculation regarding structural mergers allows focus on core EV operations.",
+      "strategy": "Monitor for volume expansion before deploying new capital.",
+      "risk": "Choppy sideways range-bound price action."
+    },
+    {
+      "ticker": "ANT",
+      "company": "Anthropic, PBC",
+      "sector": "EQUITY",
+      "source_group": "Market Mover: Most Active",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "Above 20D SMA | RSI 72.2",
+      "change_reason": "High activity surge, though RSI is slightly elevated.",
+      "sentiment_score": 65,
+      "confidence": 70,
+      "price_snapshot": "$148.50 (+33.18%)",
+      "catalyst": "Vibrant private-to-public sector interest in generative AI foundational models.",
+      "strategy": "Take partial profits given RSI overbought status; buy minor dips.",
+      "risk": "RSI(14) >= 72 indicates potential near-term pullback."
+    },
+    {
+      "ticker": "SPCX",
+      "company": "Space Exploration Technologies",
+      "sector": "EQUITY",
+      "source_group": "Market Mover: Most Active",
+      "action": "Accumulate",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 60.0",
+      "change_reason": "Solid technical structure supported by successful launch catalysts.",
+      "sentiment_score": 70,
+      "confidence": 80,
+      "price_snapshot": "$151.77 (+10.81%)",
+      "catalyst": "Successful Starship test launches targeting full rocket recovery.",
+      "strategy": "Scale into positions utilizing the $139.66 20D SMA as primary support.",
+      "risk": "Capital-intensive aerospace development cycles."
+    }
+  ],
   "top_headlines": [
     {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-      "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-      "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
-      "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
-      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
-      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories"
-    },
-    {
-      "source": "CNBC Invest",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "This e-commerce software stock is emerging as an unlikely AI winner",
-      "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html"
-    },
-    {
-      "source": "CNBC Invest",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
-      "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html"
-    },
-    {
-      "source": "CNBC Invest",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Some fast food stocks are attempting to break out. Josh Brown on how to trade them",
-      "url": "https://www.cnbc.com/2026/12/21/some-fast-food-stocks-are-attempting-to-break-out-josh-brown-on-how-to-trade-them.html"
-    },
-    {
-      "source": "CNBC Invest",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-      "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html"
-    },
-    {
-      "source": "CNBC Invest",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Kelly Evans: Cinemark showed money can be made in movies. Investor now sees potential in this stock",
-      "url": "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html"
-    },
-    {
       "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
+      "ticker_tag": "NVDA",
+      "sentiment": "Bearish",
       "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
       "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
     },
     {
       "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+      "ticker_tag": "MACRO",
+      "sentiment": "Bullish",
+      "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
+      "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
     },
     {
       "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-      "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html"
+      "ticker_tag": "SPCX",
+      "sentiment": "Bullish",
+      "title": "SpaceX launches Starship in bid for first full rocket recovery",
+      "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
     },
     {
-      "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "S&P 500 rises for a fourth session as tech stocks extend rally",
-      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
-    },
-    {
-      "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "GOOGL",
+      "sentiment": "Bullish",
+      "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/?.tsrc=rss"
     }
-  ]
+  ],
+  "model_used": "gemini-3.5-flash-lite"
 }
