@@ -1,117 +1,183 @@
 {
-  "session": "Open Market (09:30-16:00 ET)",
-  "updated_et": "2026-12-22 11:43 EST",
-  "api_error": "gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: ",
-  "model_used": "Fallback",
-  "market_mood": "Feed Active",
-  "overall_sentiment_score": 0,
-  "executive_summary": "Live market data collected; see API diagnostic above.",
-  "recommendations": [],
+  "session": "Overnight / Extended Wire",
+  "updated_et": "2026-12-22 20:23 EST",
+  "market_mood": "Cautiously Bullish",
+  "overall_sentiment_score": 62,
+  "executive_summary": "Macro sentiment remains supported by robust AI infrastructure and data center expansion themes, despite headwinds from regulatory trade friction and selective short bets by prominent macro investors. Technical postures across mega-cap leaders are split between strong uptrends and consolidation phases, with several key names showing solid momentum above their primary moving averages. Overall positioning stays constructive heading into year-end inflation data, favoring disciplined accumulation in high-conviction setups.",
+  "recommendations": [
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Strong Buy / Accumulate",
+      "prev_action": "Initial baseline",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 66.6",
+      "change_reason": "Strong breakout session with robust momentum safely below overbought territory.",
+      "sentiment_score": 85,
+      "confidence": 90,
+      "price_snapshot": "$732.04 (+33.1%)",
+      "catalyst": "Solid outperformance as a top global valuation leader alongside strong digital ad monetization.",
+      "strategy": "Accumulate on minor intraday pullbacks toward the 20D SMA support.",
+      "risk": "Potential macro sector rotation or early peak concerns regarding 2028 AI spending expectations."
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "Initial baseline",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 60.7",
+      "change_reason": "Clean uptrend continuation backed by strategic energy and retail ecosystem expansion.",
+      "sentiment_score": 75,
+      "confidence": 80,
+      "price_snapshot": "$272.83 (+5.5%)",
+      "catalyst": "New infrastructure deals and positioning to capture AI shopping agent growth avenues.",
+      "strategy": "Enter on support tests near the 256 level with upside targets toward recent highs.",
+      "risk": "Ad revenue threats from emerging conversational commerce platforms."
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "Initial baseline",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 69.4",
+      "change_reason": "Approaching overbought RSI levels despite stellar custom silicon tailwinds.",
+      "sentiment_score": 70,
+      "confidence": 75,
+      "price_snapshot": "$388.94 (+5.6%)",
+      "catalyst": "High demand for custom AI chips and strong positioning among top-tier global firms.",
+      "strategy": "Hold current positions; wait for an RSI cooldown below 60 before adding new capital.",
+      "risk": "RSI nearing the 70 overbought threshold increases vulnerability to short-term profit-taking."
+    },
+    {
+      "ticker": "PLTR",
+      "company": "Palantir Technologies Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "Initial baseline",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 68.8",
+      "change_reason": "Powerful upward momentum overcoming high-profile short interest.",
+      "sentiment_score": 78,
+      "confidence": 82,
+      "price_snapshot": "$205.75 (+14.3%)",
+      "catalyst": "Continued enterprise and government contract acceleration despite external short bets.",
+      "strategy": "Buy momentum breakouts with tight trailing stops below the 20D SMA.",
+      "risk": "High valuation multiples and aggressive counter-bets by prominent short sellers."
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "Initial baseline",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 54.6",
+      "change_reason": "Steady recovery above both moving averages supported by energy grid narratives.",
+      "sentiment_score": 68,
+      "confidence": 75,
+      "price_snapshot": "$392.16 (+8.1%)",
+      "catalyst": "Focus on Tesla Energy as electrical power constraints highlight alternative infrastructure plays.",
+      "strategy": "Swing trade off the 384 support level targeting a push toward 410.",
+      "risk": "Ongoing headline risks regarding full self-driving safety claims and regulatory scrutiny."
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "Initial baseline",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "Rebound (>20D, <50D SMA) | RSI 54.1",
+      "change_reason": "Rebounding nicely above the 20D SMA with sold-out HBM memory demand for 2027.",
+      "sentiment_score": 65,
+      "confidence": 70,
+      "price_snapshot": "$773.92 (-20.0%)",
+      "catalyst": "Massive structural demand for HBM chips paired with aggressive shareholder return programs.",
+      "strategy": "Monitor for a sustained daily close above the 50D SMA before establishing a larger long position.",
+      "risk": "Choppy price action and market debates over capital allocation sustainability."
+    },
+    {
+      "ticker": "ANT",
+      "company": "Anthropic, PBC",
+      "sector": "EQUITY",
+      "source_group": "Market Mover",
+      "action": "Trim / Avoid",
+      "prev_action": "Initial baseline",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "Above 20D SMA | RSI 72.2",
+      "change_reason": "RSI exceeds the 72 overbought limit following a sharp rally, triggering caution rules.",
+      "sentiment_score": 45,
+      "confidence": 60,
+      "price_snapshot": "$137.85 (+23.6%)",
+      "catalyst": "Surge in interest tempered by immediate headwinds from tighter AI chip export limits.",
+      "strategy": "Take profits or avoid chasing until technical consolidation brings RSI below 65.",
+      "risk": "Regulatory export curbs on AI tech and overbought technical exhaustion."
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "Initial baseline",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "Downtrend (<20D & <50D SMA) | RSI 46.3",
+      "change_reason": "Trading below both key moving averages despite attractive long-term valuation discounts.",
+      "sentiment_score": 55,
+      "confidence": 65,
+      "price_snapshot": "$134.93 (-37.2%)",
+      "catalyst": "Analyst views highlighting steep discounts and expanding data center chip opportunities.",
+      "strategy": "Keep on watch for a bullish reversal pattern before re-entering exposure.",
+      "risk": "Persistent downward momentum below major moving averages and export regulation clouds."
+    }
+  ],
   "top_headlines": [
     {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
-      "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "I\u2019m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-      "url": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-      "url": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "\u2018She has no plans for marriage\u2019: My daughter, 39, earns $115,000, lives rent-free \u2014 but only has $30,000 for retirement. What should she do?",
-      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
-    },
-    {
       "source": "CNBC Top",
-      "ticker_tag": "WIRE",
+      "ticker_tag": "NVDA",
       "sentiment": "Neutral",
-      "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
-      "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html"
+      "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
     },
     {
-      "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+      "source": "Yahoo (GOOGL)",
+      "ticker_tag": "GOOGL",
+      "sentiment": "Bullish",
+      "title": "'Immediately Contact': Trump Pitches 3 States as Data Center Hubs, Says They Have 'Everything Going' and Want Business",
+      "url": "https://finance.yahoo.com/technology/articles/immediately-contact-trump-pitches-3-233007541.html?.tsrc=rss"
     },
     {
-      "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
+      "source": "Yahoo (NVDA)",
+      "ticker_tag": "MRVL",
+      "sentiment": "Bullish",
+      "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
+      "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html?.tsrc=rss"
     },
     {
-      "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-      "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+      "source": "Yahoo (MU)",
+      "ticker_tag": "MU",
+      "sentiment": "Bullish",
+      "title": "Jim Cramer: Selling Memory Is \u201ca Real Bad Idea.\u201d Micron\u2019s Sold-Out 2027 HBM Says He Has a Point",
+      "url": "https://www.tikr.com/blog/how-is-that-sustainable-kelly-evans-asks-of-microns-19-billion-seven-day-buyback-its-remaining-52-billion-says-it-isnt?ref=yahoofinance&tlnk=yf-261222-j8rr742x&.tsrc=rss"
     },
     {
-      "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Kevin Durant lawyer says Nike \u2018will have to answer\u2019 for terminating NBA star\u2019s lifetime contract",
-      "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html"
-    },
-    {
-      "source": "CNBC Invest",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
-      "url": "https://www.cnbc.com/2026/12/22/piper-sandler-says-buy-reits-in-2027-to-ride-out-the-bumpy-economy.html"
-    },
-    {
-      "source": "CNBC Invest",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
-      "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html"
-    },
-    {
-      "source": "CNBC Invest",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Here are Tuesday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Amazon, Netflix, Meta, Disney & more",
-      "url": "https://www.cnbc.com/2026/12/22/big-tuesday-analyst-calls-on-wall-street-like-anthropic.html"
-    },
-    {
-      "source": "CNBC Invest",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Tuesday's big stock stories: What\u2019s likely to move the market in the next trading session",
-      "url": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html"
-    },
-    {
-      "source": "CNBC Invest",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "This e-commerce software stock is emerging as an unlikely AI winner",
-      "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html"
+      "source": "Yahoo (PLTR)",
+      "ticker_tag": "PLTR",
+      "sentiment": "Bearish",
+      "title": "Michael Burry Dumps Nvidia and Bets Against Palantir Again",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-dumps-nvidia-bets-202001434.html?.tsrc=rss"
     }
-  ]
+  ],
+  "model_used": "gemini-3.5-flash-lite"
 }
