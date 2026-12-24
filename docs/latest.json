@@ -1,117 +1,183 @@
 {
   "session": "Open Market (09:30-16:00 ET)",
-  "updated_et": "2026-12-23 11:35 EST",
-  "api_error": "gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-  "model_used": "Fallback",
-  "market_mood": "Feed Active",
-  "overall_sentiment_score": 0,
-  "executive_summary": "Live market data collected; see API diagnostic above.",
-  "recommendations": [],
+  "updated_et": "2026-12-24 11:27 EST",
+  "market_mood": "Cautiously Bullish",
+  "overall_sentiment_score": 65,
+  "executive_summary": "US markets are trading higher in a shortened session, supported by optimism around a Santa Claus rally as the Dow reclaims major milestones. Mega-cap tech names like Meta, Amazon, and Broadcom continue to display resilient momentum alongside robust institutional sponsorship, while select market movers show high speculative velocity.",
+  "recommendations": [
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Strong Buy / Accumulate",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 68.9",
+      "change_reason": "Rapid consumer adoption of the Muse AI assistant drove strong momentum above key moving averages.",
+      "sentiment_score": 85,
+      "confidence": 90,
+      "price_snapshot": "$738.14 (+32.0%)",
+      "catalyst": "Rapid consumer adoption of Consumer AI Agent Muse eases profitability concerns.",
+      "strategy": "Scale into pullbacks near the 20D SMA support.",
+      "risk": "RSI nearing overbought territory near 70."
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Strong Buy / Accumulate",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 66.6",
+      "change_reason": "Highlighted by high-profile institutional accumulation as a natural beneficiary of AI rotation.",
+      "sentiment_score": 80,
+      "confidence": 88,
+      "price_snapshot": "$398.93 (+11.2%)",
+      "catalyst": "Michael Burry establishes a major stake, calling it a natural winner as Nvidia's reign fades.",
+      "strategy": "Accumulate on strength while maintaining momentum breakout levels.",
+      "risk": "Valuation compression if semiconductor demand softens."
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Accumulate",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 63.6",
+      "change_reason": "Solid technical setup supported by attractive valuation commentary relative to peers.",
+      "sentiment_score": 75,
+      "confidence": 82,
+      "price_snapshot": "$274.13 (+4.6%)",
+      "catalyst": "Analyst praise highlights Amazon as one of the cheapest stocks in the market.",
+      "strategy": "Buy on minor intraday dips.",
+      "risk": "Broader consumer discretionary spending headwinds."
+    },
+    {
+      "ticker": "PLTR",
+      "company": "Palantir Technologies Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 68.6",
+      "change_reason": "Strong upside price action outperforming despite localized insider selling noise.",
+      "sentiment_score": 72,
+      "confidence": 78,
+      "price_snapshot": "$207.98 (+18.2%)",
+      "catalyst": "Bullish technical signals flashing to start 2027 despite heavy retail debate over insider selling.",
+      "strategy": "Use tight trailing stops given elevated RSI.",
+      "risk": "High valuation multiples leaving little room for error."
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 55.9",
+      "change_reason": "Positive product rollout catalysts underpinning steady recovery above both SMAs.",
+      "sentiment_score": 70,
+      "confidence": 75,
+      "price_snapshot": "$395.09 (+13.2%)",
+      "catalyst": "First private owner delivers a thrilling inaugural drive of the Cybercab with recurring revenue potential.",
+      "strategy": "Long entries supported by 20D SMA floor.",
+      "risk": "Execution risks regarding autonomous fleet deployment timelines."
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "Rebound (>20D, <50D SMA) | RSI 52.4",
+      "change_reason": "Steady cash-flow powerhouse holding ground between major moving averages.",
+      "sentiment_score": 60,
+      "confidence": 70,
+      "price_snapshot": "$344.93 (+11.2%)",
+      "catalyst": "Boring yet reliable business model continues to print massive cash flows.",
+      "strategy": "Hold existing positions; wait for a decisive breakout above the 50D SMA.",
+      "risk": "Range-bound behavior relative to high-beta AI names."
+    },
+    {
+      "ticker": "ANT",
+      "company": "Anthropic, PBC",
+      "sector": "Broader Market",
+      "source_group": "Market Mover",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "Above 20D SMA | RSI 71.6",
+      "change_reason": "Massive volume and momentum surge landing it firmly on market mover leaderboards.",
+      "sentiment_score": 78,
+      "confidence": 75,
+      "price_snapshot": "$160.64 (+44.1%)",
+      "catalyst": "Intense market activity and sector tailwinds driving heavy accumulation.",
+      "strategy": "Quick momentum trades with strict risk management.",
+      "risk": "RSI at 71.6 signals near-term overbought conditions."
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology, Inc.",
+      "sector": "EQUITY",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "Rebound (>20D, <50D SMA) | RSI 51.1",
+      "change_reason": "Consolidating following a volatile year as memory market fears persist.",
+      "sentiment_score": 50,
+      "confidence": 65,
+      "price_snapshot": "$770.92 (-15.3%)",
+      "catalyst": "CFO commentary emphasizes that profits should outrun headcount expansion.",
+      "strategy": "Monitor for base formation above the 20D SMA before deploying fresh capital.",
+      "risk": "Lingering cyclical memory demand fears."
+    }
+  ],
   "top_headlines": [
     {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year",
-      "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories"
+      "source": "CNBC Invest",
+      "ticker_tag": "AVGO",
+      "sentiment": "Bullish",
+      "title": "Michael Burry buys Broadcom, says it is \u2018natural winner as Nvidia\u2019s reign fades\u2019",
+      "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html"
     },
     {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-      "url": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "You could have over $400 in unused perks hiding in your subscriptions",
-      "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
-      "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
+      "source": "Yahoo (META)",
+      "ticker_tag": "META",
+      "sentiment": "Bullish",
+      "title": "Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse",
+      "url": "https://finance.yahoo.com/technology/articles/meta-platforms-meta-shares-soared-161324539.html"
     },
     {
       "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      "ticker_tag": "MACRO",
+      "sentiment": "Bullish",
+      "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
     },
     {
-      "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Republicans are losing faith in the economy under Trump, surveys show",
-      "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html"
+      "source": "Yahoo (AAPL)",
+      "ticker_tag": "AAPL",
+      "sentiment": "Bullish",
+      "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+      "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html"
     },
     {
-      "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
-      "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html"
-    },
-    {
-      "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
-    },
-    {
-      "source": "CNBC Top",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
-      "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html"
-    },
-    {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Broadcom (AVGO) After The House AI Chip Ban And $50 Billion Financing Exposure",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-house-ai-chip-150918764.html?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Broadcom vs. Intel: At What Multiple Does the AI Hardware Trade Flip?",
-      "url": "https://247wallst.com/investing/2026/12/23/broadcom-vs-intel-at-what-multiple-does-the-ai-hardware-trade-flip/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Forget Nvidia. This Stock Could Surprise Investors in 2027",
-      "url": "https://247wallst.com/investing/2026/12/23/forget-nvidia-this-stock-could-surprise-investors-in-2027/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "The Potential 2027 Market Superstar Nobody Is Talking About",
-      "url": "https://247wallst.com/investing/2026/12/23/the-potential-2027-market-superstar-nobody-is-talking-about/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "\u201cAbsolutely No Slowdown\u201d in Micron\u2019s HBM Pricing, per BofA\u2019s Vivek Arya. NAND\u2019s Cracks Haven\u2019t Reached Micron\u2019s Core",
-      "url": "https://www.tikr.com/blog/absolutely-no-slowdown-in-microns-hbm-pricing-per-bofas-vivek-arya-nands-cracks-havent-reached-microns-core?ref=yahoofinance&tlnk=yf-261223-8x7fj98r&.tsrc=rss"
+      "source": "Yahoo (TSLA)",
+      "ticker_tag": "TSLA",
+      "sentiment": "Bullish",
+      "title": "Tesla\u2019s first Cybercab private owner takes a \u2018thrilling\u2019 inaugural drive",
+      "url": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html"
     }
-  ]
+  ],
+  "model_used": "gemini-3.5-flash-lite"
 }
