@@ -1,117 +1,200 @@
 {
-  "session": "Open Market (09:30-16:00 ET)",
-  "updated_et": "2026-12-31 12:09 EST",
-  "api_error": "gemini-3.8-flash:  | gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: ",
-  "model_used": "Fallback",
-  "market_mood": "Feed Active",
-  "overall_sentiment_score": 0,
-  "executive_summary": "Live market data collected; see API diagnostic above.",
-  "recommendations": [],
+  "session": "Post-Market (16:00-20:00 ET)",
+  "updated_et": "2026-12-31 16:04 EST",
+  "market_mood": "Neutral / Mixed",
+  "overall_sentiment_score": 12,
+  "executive_summary": "As fiscal 2026 concludes, U.S. markets finished on a muted four-day pullback with S&P 500 annual gains anchored near 6% amidst elevated 5% bond yield headwinds. Capital rotation is starkly favoring enterprise AI infrastructure and custom silicon, while legacy semiconductor memory and hardware face competitive and capex pressures. Key leaders such as AVGO, META, and AMZN remain structurally elevated above both 20D and 50D moving averages, providing actionable relative-strength setups into 2027.",
+  "recommendations": [
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "sector": "Semiconductors",
+      "source_group": "Core Watchlist",
+      "action": "Strong Buy / Accumulate",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 59.1",
+      "change_reason": "Initiated as top conviction setup with multi-year custom silicon tailwinds and clean uptrend structure.",
+      "sentiment_score": 82,
+      "confidence": 88,
+      "price_snapshot": "$386.85 (+4.46%)",
+      "catalyst": "OpenAI multi-billion dollar custom silicon financing and projected expanding Tier-1 AI lab volume.",
+      "strategy": "Accumulate on pullbacks toward the 20D SMA ($364.08) targeting long-term breakout expansion.",
+      "risk": "Hyperscaler custom silicon concentration risk and broader semiconductor export sensitivity."
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc.",
+      "sector": "Communication Services",
+      "source_group": "Core Watchlist",
+      "action": "Strong Buy / Accumulate",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 56.3",
+      "change_reason": "Initiated with strong momentum holding firm above both 20D and 50D moving averages with fresh agentic AI catalysts.",
+      "sentiment_score": 78,
+      "confidence": 84,
+      "price_snapshot": "$703.13 (+22.85%)",
+      "catalyst": "Launch of proprietary AI agent 'Muse' driving strong monetization sentiment and advertising efficiency expectations.",
+      "strategy": "Build long exposure above $687 support with upside target into new cycle highs.",
+      "risk": "Broad digital advertising macro deceleration and elevated infrastructure depreciation costs."
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc.",
+      "sector": "Consumer Discretionary / Tech",
+      "source_group": "Core Watchlist",
+      "action": "Strong Buy / Accumulate",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 57.9",
+      "change_reason": "Initiated as hyperscaler outperformer displaying solid trend alignment above moving average confluence.",
+      "sentiment_score": 71,
+      "confidence": 80,
+      "price_snapshot": "$270.02 (+3.95%)",
+      "catalyst": "AWS expanding cloud operating margins and hyperscaler market share gains entering 2027.",
+      "strategy": "Scale entries on retests of the $262.30 20D SMA with stops set below the 50D SMA ($258.90).",
+      "risk": "Project Kuiper launch scheduling delays and consumer discretionary margin compression."
+    },
+    {
+      "ticker": "PLTR",
+      "company": "Palantir Technologies Inc.",
+      "sector": "Enterprise Software",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 67.5",
+      "change_reason": "Initiated on powerful record-high breakout supported by massive defense spending catalysts.",
+      "sentiment_score": 75,
+      "confidence": 76,
+      "price_snapshot": "$210.54 (+12.96%)",
+      "catalyst": "Pentagon contract expansions and commercial AIP momentum driving shares to record highs.",
+      "strategy": "Tactical swing entries on dips toward $200-$205; maintain strict trailing stops given RSI nearing 70.",
+      "risk": "Elevated multiple compression risk and extended momentum reversion toward 20D SMA ($193.71)."
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla, Inc.",
+      "sector": "Automotive / AI",
+      "source_group": "Core Watchlist",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 53.5",
+      "change_reason": "Initiated on recaptured moving averages combined with tangible humanoid and autonomous milestones.",
+      "sentiment_score": 64,
+      "confidence": 72,
+      "price_snapshot": "$389.99 (+5.99%)",
+      "catalyst": "Debut of Optimus Gen 3 and Robotaxi cumulative autonomous fleet crossing 20 million miles.",
+      "strategy": "Enter long with a stop placed just beneath the 50D SMA ($384.74) targeting $415.",
+      "risk": "Regulatory scrutiny on autonomous driving validation and delayed robotics revenue conversion."
+    },
+    {
+      "ticker": "FCX",
+      "company": "Freeport-McMoRan, Inc.",
+      "sector": "Basic Materials",
+      "source_group": "Market Mover",
+      "action": "Tactical Swing Buy",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D & >50D SMA | RSI 59.9",
+      "change_reason": "Initiated as top cyclical breakout candidate with commodity prices surging on trade policy shifts.",
+      "sentiment_score": 68,
+      "confidence": 74,
+      "price_snapshot": "$56.28 (-25.69%)",
+      "catalyst": "Surge in copper prices following newly announced 15% tariff measures tightening North American supplies.",
+      "strategy": "Initiate tactical long exposure above 50D SMA ($55.47), targeting intermediate resistance near $62.",
+      "risk": "Global industrial demand volatility and trade dispute escalations."
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "sector": "Semiconductors",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": ">20D, <50D SMA | RSI 42.5",
+      "change_reason": "Initiated as hold; price remains pinned below the descending 50D SMA despite reclaiming 20D SMA.",
+      "sentiment_score": 15,
+      "confidence": 66,
+      "price_snapshot": "$134.85 (-38.92%)",
+      "catalyst": "Long-term bullish analyst expectations for 2027 rebound counterbalancing severe 2026 underperformance.",
+      "strategy": "Hold existing positions; await a confirmed close above 50D SMA ($160.98) before adding risk.",
+      "risk": "Enterprise spend fragmentation toward ASIC solutions and supply chain reallocations."
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "source_group": "Core Watchlist",
+      "action": "Watchlist / Hold",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "<20D & <50D SMA | RSI 46.7",
+      "change_reason": "Initiated as neutral hold; negative price posture below both key moving averages requires stabilization.",
+      "sentiment_score": -10,
+      "confidence": 68,
+      "price_snapshot": "$281.25 (-17.12%)",
+      "catalyst": "Intensifying frontier LLM competition as competitor Grok beta benchmarks pressure search moat narrative.",
+      "strategy": "Monitor support at $275; refrain from new swing longs until price clears $288 (50D SMA).",
+      "risk": "Search market share erosion and continuing antitrust remedy overhang."
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology, Inc.",
+      "sector": "Semiconductors",
+      "source_group": "Core Watchlist",
+      "action": "Trim / Avoid",
+      "prev_action": "New",
+      "sentiment_trail": "Initial baseline",
+      "technical_badge": "<20D & <50D SMA | RSI 41.5",
+      "change_reason": "Initiated as avoid due to deep downtrend posture and severe threats to tight-supply thesis.",
+      "sentiment_score": -62,
+      "confidence": 82,
+      "price_snapshot": "$680.03 (-29.07%)",
+      "catalyst": "SK Hynix aggressive $15B ASML machine buildout threatening global memory market pricing power.",
+      "strategy": "Trim positions into relief rallies toward $720-$740; reallocate capital into stronger relative-strength tech.",
+      "risk": "Oversupply cycle acceleration in high-bandwidth memory (HBM) and margin compression."
+    }
+  ],
   "top_headlines": [
     {
       "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts",
-      "url": "https://www.tikr.com/blog/openai-is-getting-its-own-chips-coreweave-holds-up-to-22-4-billion-of-its-contracts?ref=yahoofinance&tlnk=yf-261231-prqg257c&.tsrc=rss"
+      "ticker_tag": "AVGO",
+      "sentiment": "Bullish",
+      "title": "OpenAI\u2019s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+      "url": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3&.tsrc=rss"
     },
     {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Broadcom, Marvell Can\u2019t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64531345/broadcom-marvell-ai-chip-shortage?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+      "source": "Yahoo (PLTR)",
+      "ticker_tag": "PLTR",
+      "sentiment": "Bullish",
+      "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
+      "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html?.tsrc=rss"
     },
     {
-      "source": "Yahoo (AVGO)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Broadcom Is Reportedly Lending Oracle Up to $15.7 Billion",
-      "url": "https://247wallst.com/investing/2026/12/31/broadcom-is-reportedly-lending-oracle-up-to-15-7-billion/?.tsrc=rss"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Three big things that will shape the U.S. economy in 2027",
-      "url": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Why wealth advisers scrambled to get clients into a strategy that  books losses on purpose",
-      "url": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
-      "url": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories"
-    },
-    {
-      "source": "MarketWatch",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There\u2019s good news and bad news.",
-      "url": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories"
-    },
-    {
-      "source": "Yahoo (NVDA)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "The 4 Best Dividend Stocks to Buy for 2027 With Yields Above 5%",
-      "url": "https://www.fool.com/investing/2026/12/31/the-4-best-dividend-stocks-to-buy-for-2027-with-yields-above-5/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (NVDA)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here\u2019s Why Evercore Sees Growth Stocks and NVDA Leading",
-      "url": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (NVDA)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands",
-      "url": "https://finance.yahoo.com/technology/ai/articles/strategy-increased-nvidia-corp-nvda-163052555.html?.tsrc=rss"
+      "source": "CNBC Top",
+      "ticker_tag": "FCX",
+      "sentiment": "Bullish",
+      "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
     },
     {
       "source": "Yahoo (MU)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Nvidia\u2019s RTX 5070 Launched at $549. Now Memory Goes to AI Servers First. Micron Picked Its Customers",
-      "url": "https://www.tikr.com/blog/nvidias-rtx-5070-launched-at-549-now-memory-goes-to-ai-servers-first-micron-picked-its-customers?ref=yahoofinance&tlnk=yf-261231-rv4hr552&.tsrc=rss"
+      "ticker_tag": "MU",
+      "sentiment": "Bearish",
+      "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron\u2019s Tight-Supply Story Just Got Harder",
+      "url": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg&.tsrc=rss"
     },
     {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Micron Is Staring Down Its Longest Losing Streak of 2026 While Analysts Defend It\u2014I\u2019m Buying",
-      "url": "https://247wallst.com/investing/2026/12/31/micron-is-staring-down-its-longest-losing-streak-of-2026-while-analysts-defend-it-im-buying/?.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (MU)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "Opinion: Hyperscalers and SpaceX Leave Memory \u201cin a Good Place by the Second Half of Next Year,\u201d per Matt Bryson",
-      "url": "https://www.tikr.com/blog/opinion-hyperscalers-and-spacex-leave-memory-in-a-good-place-by-the-second-half-of-next-year-per-matt-bryson?ref=yahoofinance&tlnk=yf-261231-88pm3jgx&.tsrc=rss"
-    },
-    {
-      "source": "Yahoo (INTC)",
-      "ticker_tag": "WIRE",
-      "sentiment": "Neutral",
-      "title": "CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?",
-      "url": "https://finance.yahoo.com/technology/articles/cbrs-hyperscaler-deals-lift-demand-141000657.html?.tsrc=rss"
+      "source": "MarketWatch",
+      "ticker_tag": "MACRO",
+      "sentiment": "Bearish",
+      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
     }
-  ]
+  ],
+  "model_used": "gemini-3.8-flash"
 }
